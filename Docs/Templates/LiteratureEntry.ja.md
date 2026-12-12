@@ -1,5 +1,7 @@
 # 文献のエントリ
 
+英語版（主）: [LiteratureEntry.md](LiteratureEntry.md)
+
 `ResearchNotes/Literature.md` の「文献一覧」に 1 行を足し、要点が要る文献には「要点」の節に 1 節を足す。照合していない文献は引用しない。
 
 ## 文献一覧の行

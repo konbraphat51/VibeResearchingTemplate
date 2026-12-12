@@ -1,5 +1,7 @@
 # RQ のエントリ
 
+英語版（主）: [RqEntry.md](RqEntry.md)
+
 `ResearchNotes/ResearchQuestions.md` に、RQ ごとに一覧表の 1 行と「提案」の 1 節を足す。RQ の状態が変わるたびに、一覧表の行を書き換える。
 
 ## 一覧表の行

@@ -1,5 +1,7 @@
 # 決定事項のエントリ
 
+英語版（主）: [DecisionEntry.md](DecisionEntry.md)
+
 `ResearchNotes/ResearchOverview.md` の「決定事項」の表に 1 行を足す。決定が後で変わったら、元の行は消さず、新しい行を足して「置き換え」に元の ID を書く。
 
 ## 書式

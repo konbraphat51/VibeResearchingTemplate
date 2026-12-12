@@ -1,5 +1,7 @@
 # データ源のエントリ
 
+英語版（主）: [DataSourceEntry.md](DataSourceEntry.md)
+
 `ResearchNotes/DataSources.md` に、データ源ごとに 1 節を足す。一覧表にも 1 行を足す。分かった制限（レート制限、仕様変更、遮断）は、見つけたその日に追記する。
 
 ## 一覧表の行
