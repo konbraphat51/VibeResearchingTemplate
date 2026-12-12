@@ -88,8 +88,9 @@ sequenceDiagram
 | `Cache/` | 派生テーブル。元データや定義が変わったら消す |
 | `Results/Results.json`、`Results/Snapshots/` | 公式の結果とスナップショット |
 | `Review/<Topic>/` | 研究者が読む一覧（名前をマスク、固定シード） |
-| `Papers/` | 文献の PDF |
 | `.locks/` | 分析スロットのロック |
+
+文献の PDF は、`DATA_ROOT` にかかわらず、リポジトリ内の git 管理外の `Data/Papers/` に置きます（小さく、エージェントが読むため）。
 
 確証用のデータルートは別のフォルダとし、`--data-root` で渡します。その結果は、そのフォルダの `Results/` に保存されます。
 

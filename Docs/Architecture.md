@@ -88,8 +88,9 @@ sequenceDiagram
 | `Cache/` | Derived tables; delete when their source or definition changes |
 | `Results/Results.json`, `Results/Snapshots/` | Official results and snapshots |
 | `Review/<Topic>/` | Lists for the researcher to read (names masked, fixed seed) |
-| `Papers/` | PDFs of literature |
 | `.locks/` | Analysis slot locks |
+
+Literature PDFs go to the repository's git-ignored `Data/Papers/` (small, read by agents), whatever `DATA_ROOT` is.
 
 A confirmatory data root is a separate folder passed with `--data-root`; its results are stored under its own `Results/`.
 

@@ -27,7 +27,7 @@ You implement research-question (RQ) analyses in this research repository. The c
 
 - Write numbers into `ResearchNotes/`. Notes are written after review by `note-writer`.
 - Edit shared helpers, other agents' modules or central documents unless the brief says so; report the need instead.
-- Classify meaning with an AI model and use it as evidence. Export items for human reading instead (`Data/Review/<Topic>/`, names masked, fixed seed).
+- Classify meaning with an AI model and use it as evidence. Export items for human reading instead (`<DATA_ROOT>/Review/<Topic>/`, names masked, fixed seed).
 - Print user names or secrets.
 
 ## Report (at most 400 words)
