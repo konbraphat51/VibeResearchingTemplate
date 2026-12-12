@@ -11,29 +11,30 @@ from pathlib import Path
 
 from HookCommon import project_root, read_payload, run_git
 
-STATE_HEADING = "## 現在の状況"
-"""Heading of the state section in ResearchNotes/ResearchOverview.md."""
+STATE_HEADINGS = ("## Current state", "## 現在の状況")
+"""Headings of the state section in ResearchNotes/ResearchOverview.md (English or Japanese notes)."""
 
 MAX_STATE_LINES = 20
 """Lines of the state section to print."""
 
 
 def read_state(root: Path) -> list[str]:
-    """Returns the lines of the current-state section of the research overview."""
+    """Returns a title line and the lines of the current-state section of the research overview."""
     overview = root / "ResearchNotes" / "ResearchOverview.md"
     if not overview.exists():
         return []
     lines = overview.read_text(encoding="utf-8").splitlines()
-    if STATE_HEADING not in lines:
+    heading = next((line for line in lines if line.strip() in STATE_HEADINGS), None)
+    if heading is None:
         return []
-    start = lines.index(STATE_HEADING) + 1
-    section: list[str] = []
+    start = lines.index(heading) + 1
+    section = [f"ResearchOverview.md / {heading.removeprefix('## ').strip()}:"]
     for line in lines[start:]:
         if line.startswith("## "):
             break
         if line.strip() and not line.startswith("<!--"):
             section.append(line)
-    return section[:MAX_STATE_LINES]
+    return section[: MAX_STATE_LINES + 1]
 
 
 def data_root(root: Path) -> Path:
@@ -60,7 +61,6 @@ def main() -> None:
     print(f"held analysis slots: {', '.join(held) if held else 'none'}")
     state = read_state(root)
     if state:
-        print("ResearchOverview.md / 現在の状況:")
         print("\n".join(state))
 
 
