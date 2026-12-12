@@ -1,1 +1,73 @@
 # VibeResearchingTemplate
+
+Japanese version: [README.ja.md](README.ja.md)
+
+A template repository for research in which Claude Code does most of the work — collecting open data, writing and running analyses, reading literature and writing notes — while the researcher sets the direction, checks the output and writes the paper.
+
+It packages the working pattern of several such projects:
+
+- **A staged workflow** (setup → background → free exploration → paper themes → deepening → paper package → confirmation → writing), each stage with a Claude Code skill and document templates.
+- **Central research documents**: one RQ list, one analysis-results document and one paper-themes document (plus literature, data sources, decisions and a rerun ledger), updated in place instead of dated copies.
+- **Quality rules** learned the hard way: review before numbers, defect classes turned into checklists and hooks, exploration separated from confirmation, no AI judgments of meaning as evidence, verified literature only.
+- **A small Python kit** (`research` CLI) that discovers analysis modules, runs them under a machine-wide slot lock and stores results with provenance, snapshots and comparisons.
+
+## Setup
+
+Requirements: [uv](https://docs.astral.sh/uv/), git, and [Claude Code](https://claude.com/claude-code).
+
+```bash
+git clone <your repository created from this template>
+cd <repository>
+uv sync
+cp .env.example .env        # then fill in DATA_ROOT and API keys
+uv run pytest -q
+```
+
+Then start Claude Code in the repository and run `/research-init` with your research interest, for example:
+
+```text
+/research-init <your research interest>. Can this be explored with open data?
+```
+
+`CLAUDE.md` is the research extension of the base rules in `CLAUDE.base.md`; Claude Code reads both.
+
+## Second run and later
+
+```bash
+uv sync                      # after pulling changes
+uv run research results stale
+```
+
+Open Claude Code; the session-start hook prints the git state and the current research state from `ResearchNotes/ResearchOverview.md`.
+
+## Important commands
+
+| Command | What it does |
+| --- | --- |
+| `uv run research list` | List discovered analyses (`Src/ResearchKit/Analyses/Rq*.py`) |
+| `uv run research analyze RQ001 [RQ002 ...\|all]` | Run analyses under the slot lock and store results with provenance (`--data-root`, `--slots`) |
+| `uv run research results show RQ001` | Print one stored result |
+| `uv run research results snapshot --label <label>` | Save a copy of the results before a change |
+| `uv run research results compare <old.json> <new.json>` | List sign flips, significance changes, large changes |
+| `uv run research results stale` | List analyses whose result is missing or older than their code |
+| `uv run black --check . && uv run ruff check . && uv run mypy && uv run pytest -q` | All checks |
+
+Claude Code skills: `/research-init`, `/rq-cycle`, `/new-rq`, `/paper-themes`, `/paper-package`, `/confirmatory-plan`, `/submission-check`, `/handoff`.
+
+## Layout
+
+| Path | Contents |
+| --- | --- |
+| `CLAUDE.md`, `CLAUDE.base.md` | Research extension and base rules for Claude Code |
+| `ResearchNotes/` | Central research documents (Japanese by default), background notes, paper packages |
+| `Docs/Templates/` | Templates for every stage's documents |
+| `Docs/AnalysisGotchas.md` | Defect checklist for implementers and reviewers |
+| `Docs/Architecture.md` | Code architecture |
+| `Src/ResearchKit/` | Analysis runner, result store, CLI |
+| `Tests/` | Tests |
+| `.claude/` | Subagents, skills, hooks and settings |
+| `Data/` (git-ignored, or `DATA_ROOT`) | Raw data, caches, results, review lists, papers |
+
+## Licence
+
+See [LICENSE](LICENSE).
