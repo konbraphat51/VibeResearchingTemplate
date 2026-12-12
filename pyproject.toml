@@ -53,3 +53,7 @@ explicit_package_bases = true
 testpaths = ["Tests"]
 python_files = ["*Test.py"]
 pythonpath = ["Src", "."]
+
+[tool.ruff.lint.isort]
+# Keeps imports of the package first-party in templates outside Src too (.claude/skills/new-rq).
+known-first-party = ["ResearchKit"]
