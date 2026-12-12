@@ -2,7 +2,7 @@
 
 この研究で使うすべての文献を 1 か所で管理する。引用してよいのは「照合: 済」の文献だけ。全文の PDF は git 管理外の `Data/Papers/<Key>.pdf` に置く。
 
-書式は [Docs/Templates/LiteratureEntry.md](../Docs/Templates/LiteratureEntry.md)。
+書式は [Docs/Templates/LiteratureEntry.ja.md](../Docs/Templates/LiteratureEntry.ja.md)。
 
 ## 文献一覧
 

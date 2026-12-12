@@ -38,7 +38,7 @@
 
 ## 決定事項
 
-書式は [Docs/Templates/DecisionEntry.md](../Docs/Templates/DecisionEntry.md)。
+書式は [Docs/Templates/DecisionEntry.ja.md](../Docs/Templates/DecisionEntry.ja.md)。
 
 | ID | 日付 | 決めたこと | 理由 | 決めた人 | 影響 | 置き換え |
 | --- | --- | --- | --- | --- | --- | --- |

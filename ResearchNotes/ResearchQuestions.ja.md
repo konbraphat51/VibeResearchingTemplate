@@ -2,7 +2,7 @@
 
 この研究で立てたすべての RQ を、提案から判定まで 1 か所で管理する。一覧表は 1 RQ につき 1 行。各 RQ の提案の中身は下の「提案」に、分析の結果は [AnalysisResults.md](AnalysisResults.md) にある。
 
-書式は [Docs/Templates/RqEntry.md](../Docs/Templates/RqEntry.md)。番号は `RQ001` から通しで振り、使い回さない。
+書式は [Docs/Templates/RqEntry.ja.md](../Docs/Templates/RqEntry.ja.md)。番号は `RQ001` から通しで振り、使い回さない。
 
 ## 一覧
 
