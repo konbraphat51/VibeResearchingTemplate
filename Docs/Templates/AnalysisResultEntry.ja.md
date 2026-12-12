@@ -1,5 +1,7 @@
 # 分析結果のエントリ
 
+英語版（主）: [AnalysisResultEntry.md](AnalysisResultEntry.md)
+
 `ResearchNotes/AnalysisResults.md` に、RQ ごとに 1 節を足す。節は RQ の番号順に並べる。冒頭の一覧表にも 1 行を足す。
 
 ## 一覧表の行
