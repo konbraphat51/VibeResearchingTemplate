@@ -7,7 +7,7 @@ A template repository for research in which Claude Code does most of the work �
 It packages the working pattern of several such projects:
 
 - **A staged workflow** (setup → background → free exploration → paper themes → deepening → paper package → confirmation → writing), each stage with a Claude Code skill and document templates.
-- **Central research documents**: one RQ list, one analysis-results document and one paper-themes document (plus literature, data sources, decisions and a rerun ledger), updated in place instead of dated copies.
+- **Central research documents**: one RQ index with the RQ sections in parts of ten, and one paper-themes document (plus literature, data sources, decisions and a rerun ledger), updated in place instead of dated copies.
 - **Quality rules** learned the hard way: review before numbers, defect classes turned into checklists and hooks, exploration separated from confirmation, no AI judgments of meaning as evidence, verified literature only.
 - **A small Python kit** (`research` CLI) that discovers analysis modules, runs them under a machine-wide slot lock and stores results with provenance, snapshots and comparisons.
 

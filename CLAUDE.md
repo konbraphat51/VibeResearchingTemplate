@@ -18,7 +18,7 @@ The work moves through these stages. Stages 3 to 5 repeat many times.
 | --- | --- | --- | --- |
 | 1. Setup | Turn the user's interest into a project; survey data sources; build collectors | `/research-init` | `ResearchOverview.md`, `DataSources.md` |
 | 2. Background | Learn the domain: rules/specs, community lore, prior work | (direct) | `ResearchNotes/Background/<Topic>.md` ([DomainNote](Docs/Templates/DomainNote.md)), `Literature.md` |
-| 3. Free exploration | Propose RQs around the user's axis and analyse many of them | `/rq-cycle` | `ResearchQuestions.md`, `AnalysisResults.md` |
+| 3. Free exploration | Propose RQs around the user's axis and analyse many of them | `/rq-cycle` | `ResearchQuestions.md`, `Rqs/Rq001to010.md`, … |
 | 4. Paper themes | Synthesize several RQ results into paper-level questions (a storyline in which each RQ plays a role; a single RQ is a finding, not a theme); check novelty against literature; rate value and distance to submission | `/paper-themes` | `PaperThemes.md` |
 | 5. Deepening | Plan and run the analyses a chosen theme needs; answer external reviews | `/rq-cycle` (with a theme) | same central documents |
 | 6. Paper package | Literature, paper flow, reproducible notebook for one theme | `/paper-package` | `ResearchNotes/Papers/<ThemeId>/` |
@@ -34,8 +34,8 @@ The main research records are **one document each**, updated in place. Do not sp
 | Document | Holds | Entry template |
 | --- | --- | --- |
 | `ResearchNotes/ResearchOverview.md` | interest, scope, data, decision log, current state, open work | [DecisionEntry](Docs/Templates/DecisionEntry.md) |
-| `ResearchNotes/ResearchQuestions.md` | every RQ: one table row each, from proposal to verdict | [RqEntry](Docs/Templates/RqEntry.md) |
-| `ResearchNotes/AnalysisResults.md` | one section per analysed RQ, in ID order | [AnalysisResultEntry](Docs/Templates/AnalysisResultEntry.md) |
+| `ResearchNotes/ResearchQuestions.md` | index of every RQ (one row each), batches, findings across RQs | [RqEntry](Docs/Templates/RqEntry.md) |
+| `ResearchNotes/Rqs/Rq001to010.md`, … | one section per RQ holding question, value, method, results, interpretation and implications; **ten RQs per file** | [RqEntry](Docs/Templates/RqEntry.md) |
 | `ResearchNotes/PaperThemes.md` | every paper theme with value, novelty and distance to submission | [PaperThemeEntry](Docs/Templates/PaperThemeEntry.md) |
 | `ResearchNotes/Literature.md` | every verified work and the works the user must fetch by hand | [LiteratureEntry](Docs/Templates/LiteratureEntry.md) |
 | `ResearchNotes/DataSources.md` | data sources, access, limits, terms of use | [DataSourceEntry](Docs/Templates/DataSourceEntry.md) |
@@ -48,7 +48,7 @@ Rules:
 - Update the overview table at the top of a document whenever an entry changes. The table is how the next session orients itself.
 - Do not rewrite a past result silently. A changed number goes into the entry's `Corrections` (`訂正履歴`) section with the date, the old and new value and the cause.
 - These files grow large. Read them by locating headings (`Grep "^## RQ042"`) and reading that range, not the whole file.
-- One fact lives in one place. Other documents link to the entry (`AnalysisResults.md#rq042`) instead of repeating numbers.
+- One fact lives in one place. Other documents link to the entry (`Rqs/Rq041to050.md#rq042`) instead of repeating numbers.
 - **Languages.** System documents in `Docs/`, including every template in `Docs/Templates/` and `Docs/AnalysisGotchas.md`, follow the base rule: English `X.md` (primary) and Japanese `X.ja.md`. Research notes are written in one language, chosen at `/research-init` (default: the language of the user's prompt), recorded as a `DEC-` entry and kept for the whole project. `/research-init` keeps that language's note skeletons as `X.md` and deletes the others. Use the templates of the notes' language (`X.ja.md` for Japanese notes).
 - **Labels.** Fixed labels in tables and status fields (RQ status, verdict, novelty, distance, section names…) come from the label table in [Docs/Templates/README.md](Docs/Templates/README.md#labels), in the notes' language. This file and the agent and skill definitions name labels in English; use the matching label of the notes' language.
 
