@@ -1,5 +1,7 @@
 # 投稿前の監査
 
+英語版（主）: [SubmissionCheck.md](SubmissionCheck.md)
+
 `ResearchNotes/Papers/<ThemeId>/SubmissionCheck.md` として作る。論文案が拠るすべての数値と主張を、投稿の前に点検する。投稿を妨げる項目を先に書き、準備のできた項目を後に書く。
 
 ## 書式

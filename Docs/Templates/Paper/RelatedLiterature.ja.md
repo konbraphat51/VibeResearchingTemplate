@@ -1,5 +1,7 @@
 # 関連文献（論文化パッケージ）
 
+英語版（主）: [RelatedLiterature.md](RelatedLiterature.md)
+
 `ResearchNotes/Papers/<ThemeId>/RelatedLiterature.md` として作る。このテーマの論文で引く文献を再調査し、確度を上げ、本研究との関係を明記する。文献そのものの書誌と照合の状態は `ResearchNotes/Literature.md` に置き、ここでは Key で指す。
 
 ## 書式

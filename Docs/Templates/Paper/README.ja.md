@@ -1,5 +1,7 @@
 # 論文化パッケージの目次
 
+英語版（主）: [README.md](README.md)
+
 `ResearchNotes/Papers/<ThemeId>/README.md` として作る。1 つの論文テーマ（`PaperThemes.md` の T 番号）を論文にするための材料を 1 つのフォルダにまとめる。速報版と本論文のように版を分けるときは `<ThemeId>_<版>`（例：`T01_Preliminary`）のフォルダにする。
 
 ## 書式

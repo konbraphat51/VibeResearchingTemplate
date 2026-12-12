@@ -1,5 +1,7 @@
 # 再現用ノートブックの書き方
 
+英語版（主）: [AnalysisNotebook.md](AnalysisNotebook.md)
+
 `ResearchNotes/Papers/<ThemeId>/AnalysisNotebook.ipynb` を作るときの決まり。論文の主張を支える分析を、このリポジトリの他のノートを読まなくても独立に追えるようにする。説明は日本語で書く。
 
 ## 構成

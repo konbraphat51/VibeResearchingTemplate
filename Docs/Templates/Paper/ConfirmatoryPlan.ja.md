@@ -1,5 +1,7 @@
 # 確証の計画（事前登録）
 
+英語版（主）: [ConfirmatoryPlan.md](ConfirmatoryPlan.md)
+
 `ResearchNotes/Papers/<ThemeId>/ConfirmatoryPlan.md` として作る。探索で得た仮説を、まだ読んでいないデータで一度だけ検定するための計画。確証用のデータを読む**前に**コミットし、ユーザーの指示で凍結タグ（例：`t01-freeze`）を打つ。git のコミット時刻が登録の時刻になる。凍結のタグ打ちと確証データの収集開始は、ユーザーだけが決める。
 
 ## 書式
