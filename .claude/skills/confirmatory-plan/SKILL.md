@@ -14,7 +14,7 @@ Arguments: the theme ID.
 
 ## 2. Write the plan
 
-- Create or update `ResearchNotes/Papers/<ThemeId>/ConfirmatoryPlan.md` from `Docs/Templates/Paper/ConfirmatoryPlan.md`.
+- Create or update `ResearchNotes/Papers/<ThemeId>/ConfirmatoryPlan.md` from `Docs/Templates/Paper/ConfirmatoryPlan.md`. Use the templates and labels of the notes' language (`CLAUDE.md` §2).
 - For every hypothesis: which competing explanations it supports or does not; remove hypotheses that give the same conclusion whatever the result.
 - Check every comparison for results decided by definitions alone (`Docs/AnalysisGotchas.md` item 11); move such comparisons to description and say why.
 - Power: estimate from the exploratory effect and its standard error, clustered by the unit that carries precision (videos, games, players), for the effect and half of it. Derive the run condition from it and estimate when it will be met.

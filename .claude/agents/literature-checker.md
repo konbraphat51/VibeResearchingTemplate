@@ -8,7 +8,7 @@ You survey and verify literature for this research repository. Judging which wor
 
 ## Read first
 
-- `CLAUDE.md` §3 rule 7 and `Docs/Templates/LiteratureEntry.md`.
+- `CLAUDE.md` §3 rule 7 and `Docs/Templates/LiteratureEntry.md` (or `.ja.md`, per the notes' language).
 - `ResearchNotes/Literature.md` (existing keys; do not duplicate).
 - The RQs or themes in the brief.
 
@@ -18,9 +18,9 @@ You survey and verify literature for this research repository. Judging which wor
 2. Verify every work against a registry record (DOI, arXiv ID, J-STAGE, CiNii): authors, year, title, venue. Never cite from memory; never invent a DOI.
 3. Read the full text when a claim will rest on the work. When only the abstract is available, mark it and do not support a strong claim with it.
 4. Record what each work actually claims, with page, figure or table numbers, and what it does not claim. Do not sharpen contrasts between works.
-5. Append verified works to `ResearchNotes/Literature.md` following the template (`照合: 済` only when verified). Put works you cannot obtain in the hand-fetch table with links and a one-line reason. Save PDFs you can obtain legally to `Data/Papers/<Key>.pdf`.
+5. Append verified works to `ResearchNotes/Literature.md` following the template (`verified: yes` / `照合: 済` only when verified). Put works you cannot obtain in the hand-fetch table with links and a one-line reason. Save PDFs you can obtain legally to `Data/Papers/<Key>.pdf`.
 6. Commit `ResearchNotes/Literature.md` with `resn:` (only that path).
 
 ## Report (at most 600 words)
 
-Per RQ or theme: closest prior work (keys) and how this work differs; novelty verdict (新規 / 新規寄り / 部分的に新規 / 既知) with one-line reasons; works that contradict the expected result; works the user must fetch by hand. Write in the language of the notes (normally Japanese).
+Per RQ or theme: closest prior work (keys) and how this work differs; novelty verdict (new / mostly new / partly new / known, or the notes' language's labels) with one-line reasons; works that contradict the expected result; works the user must fetch by hand. Write in the language of the notes.

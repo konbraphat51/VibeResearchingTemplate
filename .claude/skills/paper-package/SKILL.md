@@ -1,6 +1,6 @@
 ---
 name: paper-package
-description: Builds the paper package for one paper theme in ResearchNotes/Papers/<ThemeId>/ - re-checked related literature, a detailed bulleted paper flow with figures and tables, and a Japanese reproduction notebook stressing each analysis's purpose and interpretation. Use when the user asks to turn a theme into a paper draft ("論文案 X について文献調査・Jupyter Notebook・文案を作成", "速報版/学会誌版の構成").
+description: Builds the paper package for one paper theme in ResearchNotes/Papers/<ThemeId>/ - re-checked related literature, a detailed bulleted paper flow with figures and tables, and a reproduction notebook in the notes' language stressing each analysis's purpose and interpretation. Use when the user asks to turn a theme into a paper draft ("論文案 X について文献調査・Jupyter Notebook・文案を作成", "速報版/学会誌版の構成").
 ---
 
 # Paper package (stage 6)
@@ -10,7 +10,7 @@ Arguments: the theme ID (e.g. `T03`) and, if given, the version and format (e.g.
 ## 1. Scope
 
 - Read the theme's section in `PaperThemes.md` and the sections of its RQs.
-- Create `ResearchNotes/Papers/<ThemeId>[_<Version>]/README.md` from `Docs/Templates/Paper/README.md`. Fix the 1–3 claims of this version; list what is moved out and where.
+- Create `ResearchNotes/Papers/<ThemeId>[_<Version>]/README.md` from `Docs/Templates/Paper/README.md`. Use the templates and labels of the notes' language (`CLAUDE.md` §2). Fix the 1–3 claims of this version; list what is moved out and where.
 - If the user splits versions (e.g. a 6-page preliminary report and a 12-page journal article), propose the structure of each first and agree on which claims go where.
 - Note whether the data is exploratory; if size or period was never justified, say so in the README.
 

@@ -9,13 +9,13 @@ Work through the steps in order and keep the user informed in one line per step.
 
 ## 0. Orient (cheap)
 
-- Read `ResearchNotes/ResearchOverview.md` (現在の状況, 決定事項) and the overview tables of `ResearchQuestions.md`, `AnalysisResults.md`, `PaperThemes.md`. Do not read whole sections.
+- Read `ResearchNotes/ResearchOverview.md` ("Current state", "Decisions") and the overview tables of `ResearchQuestions.md`, `AnalysisResults.md`, `PaperThemes.md`. Do not read whole sections.
 - Run `uv run research results stale` and `git status -sb`. Check `ResearchNotes/PendingReruns.md` for open S1 entries.
 
 ## 1. Ideate
 
 - Record the request as a new batch row in `ResearchQuestions.md` (軸とバッチ): date, axis, size, the user's words.
-- Propose RQs up to the requested size (default 8 per round). Each needs the fields of `Docs/Templates/RqEntry.md`. Reject duplicates of existing rows. Prefer questions whose null result is informative.
+- Propose RQs up to the requested size (default 8 per round). Each needs the fields of `Docs/Templates/RqEntry.md`. Use the templates and labels of the notes' language (`CLAUDE.md` §2). Reject duplicates of existing rows. Prefer questions whose null result is informative.
 - When asked for "new approaches", vary the data cut, the theory or the method, and say which.
 - When deepening a paper theme, derive RQs from its 残作業 and its likely referee objections.
 - Add the rows (状態 `提案`) and proposal sections, and commit (`resn:`).
@@ -52,6 +52,6 @@ Work through the steps in order and keep the user informed in one line per step.
 ## 7. Commit and report
 
 - Commit granular units: `feat:`/`fix:` per module, `resn:` per note. Run the full checks.
-- Update 現在の状況 in `ResearchOverview.md`.
+- Update "Current state" in `ResearchOverview.md`.
 - Report in the user's language: findings (with links), what reviews changed, remaining candidate RQs (so the user can approve them at once), and what is unpushed.
 - If time or count remains in the user's request, start the next round from step 1.

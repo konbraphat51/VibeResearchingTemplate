@@ -7,6 +7,6 @@ description: Writes a handoff for another session, machine or agent - what to re
 
 1. Stop or note anything running: background commands (what they do, progress, how to resume), held slots in `<DATA_ROOT>/.locks`.
 2. Commit finished units. Do not push unless the user says so; say what is unpushed.
-3. Update 現在の状況 and 残っている作業 in `ResearchNotes/ResearchOverview.md`.
-4. Write the handoff from `Docs/Templates/Handoff.md`. Output it in the chat; do not commit it unless the user asks. Use the language the user asks for (default: the user's language).
+3. Update "Current state" and "Remaining work" in `ResearchNotes/ResearchOverview.md`.
+4. Write the handoff from `Docs/Templates/Handoff.md` (or `Handoff.ja.md` for a Japanese handoff). Output it in the chat; do not commit it unless the user asks. Use the language the user asks for (default: the user's language).
 5. Include the traps a new session falls into (e.g. data lives on a drive the new session may not look at; a collector that must not be stopped).
