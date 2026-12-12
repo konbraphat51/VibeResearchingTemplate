@@ -9,13 +9,13 @@ Work through the steps in order and keep the user informed in one line per step.
 
 ## 0. Orient (cheap)
 
-- Read `ResearchNotes/ResearchOverview.md` ("Current state", "Decisions") and the overview tables of `ResearchQuestions.md`, `AnalysisResults.md`, `PaperThemes.md`. Do not read whole sections.
+- Read `ResearchNotes/ResearchOverview.md` ("Current state", "Decisions") and the index of `ResearchQuestions.md` and the overview table of `PaperThemes.md`. Do not read whole sections.
 - Run `uv run research results stale` and `git status -sb`. Check `ResearchNotes/PendingReruns.md` for open S1 entries.
 
 ## 1. Ideate
 
 - Record the request as a new batch row in `ResearchQuestions.md` ("Axes and batches"): date, axis, size, the user's words.
-- Propose RQs up to the requested size (default 8 per round). Each needs the fields of `Docs/Templates/RqEntry.md`. Use the templates and labels of the notes' language (`CLAUDE.md` §2). Reject duplicates of existing rows. Prefer questions whose null result is informative.
+- Propose RQs up to the requested size (default 8 per round). Each needs the fields of `Docs/Templates/RqEntry.md`, written as its section in the part file of ten RQs (`Rqs/`), including its value. Use the templates and labels of the notes' language (`CLAUDE.md` §2). Reject duplicates of existing rows. Prefer questions whose null result is informative.
 - When asked for "new approaches", vary the data cut, the theory or the method, and say which.
 - When deepening a paper theme, derive RQs from its remaining work and its likely referee objections.
 - Add the rows (status `proposed`) and proposal sections, and commit (`resn:`).
@@ -45,8 +45,8 @@ Work through the steps in order and keep the user informed in one line per step.
 
 ## 6. Notes
 
-- `note-writer` (or yourself) writes each reviewed RQ into `AnalysisResults.md` and updates its row in `ResearchQuestions.md`.
-- Update `AnalysisResults.md` "Seen across RQs" if the batch shows a cross-cutting pattern.
+- `note-writer` (or yourself) writes each reviewed RQ's results into its section in `Rqs/Rq<start>to<end>.md` and updates its row in `ResearchQuestions.md`.
+- Update `ResearchQuestions.md` "Seen across RQs" if the batch shows a cross-cutting pattern.
 - If a result bears on a paper theme, update that theme's evidence and distance in `PaperThemes.md` (numbers only from reviewed RQs).
 
 ## 7. Commit and report

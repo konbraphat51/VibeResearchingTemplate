@@ -26,7 +26,7 @@ class Analysis(ABC):
 
     Attributes:
         analysis_id: Stable ID such as "RQ001"; never reused.
-        title: Short plain title, the same as in ResearchNotes/ResearchQuestions.md.
+        title: Short plain title, the same as in ResearchNotes/ResearchQuestions.md and the RQ's section in ResearchNotes/Rqs/.
     """
 
     analysis_id: ClassVar[str]

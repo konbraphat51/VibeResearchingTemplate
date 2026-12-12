@@ -11,7 +11,7 @@ import sys
 
 from HookCommon import normalize_path, read_payload, tool_input
 
-CENTRAL_DOCUMENTS = ("ResearchOverview", "ResearchQuestions", "AnalysisResults", "PaperThemes", "Literature", "DataSources", "PendingReruns")
+CENTRAL_DOCUMENTS = ("ResearchOverview", "ResearchQuestions", "PaperThemes", "Literature", "DataSources", "PendingReruns")
 """Central documents that must be updated in place, never copied into dated files."""
 
 DATED_COPY = re.compile(r"ResearchNotes/(?:.*/)?\d{8}_[^/]*(?:" + "|".join(CENTRAL_DOCUMENTS) + r")[^/]*\.md$")

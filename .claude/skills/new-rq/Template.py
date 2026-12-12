@@ -1,4 +1,4 @@
-"""RQXXX: TEMPLATE_TITLE. See ResearchNotes/ResearchQuestions.md#rqxxx for the question and hypotheses."""
+"""RQXXX: TEMPLATE_TITLE. See its section in ResearchNotes/Rqs/ (ten RQs per file) for the question and hypotheses."""
 
 from typing import Any
 

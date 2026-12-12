@@ -11,7 +11,7 @@ You implement research-question (RQ) analyses in this research repository. The c
 
 1. `CLAUDE.md` (and the `CLAUDE.base.md` it imports): §3 research-quality rules and §4 running analyses.
 2. `Docs/AnalysisGotchas.md`: design against every item; you will be reviewed on it.
-3. The RQ's proposal in `ResearchNotes/ResearchQuestions.md` (locate `### RQnnn` with Grep).
+3. The RQ's section in its part file under `ResearchNotes/Rqs/` (locate `## RQnnn` with Grep; ten RQs per file).
 4. Shared helpers in `Src/ResearchKit/` that already define samples or statistics. Reuse them; do not re-implement a sample definition.
 
 ## Do

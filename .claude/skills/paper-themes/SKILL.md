@@ -9,7 +9,7 @@ The essence of this stage is **synthesis**. A paper theme is not an RQ with a ne
 
 ## 1. Collect the findings (input)
 
-- Read the overview tables of `AnalysisResults.md` and `PaperThemes.md`, and the sections of the RQs that look promising (Grep `## RQnnn`).
+- Read the index of `ResearchQuestions.md`, the overview table of `PaperThemes.md`, and the sections of the RQs that look promising in `Rqs/` (Grep `## RQnnn`).
 - Fill or update the "Findings" table in `PaperThemes.md`: one line per finding (RQ, the finding in one sentence, status, closest prior work, per-finding novelty). Retracted or null findings stay in the list; they can bound a theme.
 
 ## 2. Synthesize (the main step)
