@@ -9,8 +9,7 @@ The folder for research records. The main records are not split by date; update 
 | Document | Contents |
 | --- | --- |
 | [ResearchOverview.md](ResearchOverview.md) | interest, scope, data, decisions and current state of the research (read first) |
-| [ResearchQuestions.md](ResearchQuestions.md) | list of RQs (from proposal to verdict) |
-| [AnalysisResults.md](AnalysisResults.md) | analysis results (one section per RQ) |
+| [ResearchQuestions.md](ResearchQuestions.md) | index of RQs (from proposal to verdict), batches and cross-RQ findings |
 | [PaperThemes.md](PaperThemes.md) | paper themes (value, novelty, distance to submission) |
 | [Literature.md](Literature.md) | works and the hand-fetch list |
 | [DataSources.md](DataSources.md) | data sources and their limits |
@@ -21,6 +20,7 @@ The folder for research records. The main records are not split by date; update 
 | Folder | Contents |
 | --- | --- |
 | [Background/](Background/README.md) | domain notes on the subject's specs, received views and history (one file per topic) |
+| [Rqs/](Rqs/README.md) | one section per RQ (question, value, method, results, interpretation, implications), ten RQs per file |
 | [Papers/](Papers/README.md) | paper packages per paper theme (`<ThemeId>/`) |
 
 One-off notes that fit none of the above (e.g. a single investigation the user asked for) go in this folder as `YYYYMMDD_<Name>.md`.
