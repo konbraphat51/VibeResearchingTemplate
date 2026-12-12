@@ -5,12 +5,22 @@ description: Sets up a new research project from this template - records the use
 
 # Research project setup (stage 1)
 
-Keep the user informed in one line per step. Write notes in the user's language.
+Keep the user informed in one line per step.
+
+## 0. Choose the notes language
+
+Research notes are written in one language for the whole project. Default to the language of the user's prompt; ask only if the user's messages mix languages.
+
+- **Japanese:** for every `X.ja.md` under `ResearchNotes/`, delete the English `X.md` and rename `X.ja.md` to `X.md` (`git mv`), so that links between notes stay valid.
+- **English:** delete every `X.ja.md` under `ResearchNotes/`.
+- Remove the "Template only" paragraph from `ResearchNotes/README.md`.
+- From now on use the templates of that language (`Docs/Templates/X.ja.md` for Japanese) and the labels of that language from the label table in `Docs/Templates/README.md#labels`.
+- Commit (`resn: choose <language> for research notes`). Record the choice as `DEC-001` in step 1.
 
 ## 1. Record the interest
 
-- Fill `ResearchNotes/ResearchOverview.md`: 研究の関心 (quote the user's words), 分野, ねらう成果, 範囲. Leave unknowns as 未定.
-- Add `DEC-001` for the starting decision (scope, data policy) if the user stated one.
+- Fill `ResearchNotes/ResearchOverview.md`: research interest (quote the user's words), field, intended output, scope. Leave unknowns as "undecided".
+- Add `DEC-001` for the notes language, and further `DEC-` entries for starting decisions the user stated (scope, data policy).
 
 ## 2. Evaluate feasibility
 
@@ -19,7 +29,7 @@ Keep the user informed in one line per step. Write notes in the user's language.
 
 ## 3. Survey data sources
 
-- For each candidate source add an entry to `ResearchNotes/DataSources.md` (template `Docs/Templates/DataSourceEntry.md`): access method, period, size, limits, terms of use, sampling bias.
+- For each candidate source add an entry to `ResearchNotes/DataSources.md` (template `Docs/Templates/DataSourceEntry.md`, or `.ja.md`): access method, period, size, limits, terms of use, sampling bias.
 - Probe each source with one small request before building a collector. Record rate limits as you find them.
 - If credentials are needed, add the variable names to `.env.example` and ask the user to put the values in `.env`. Never read or print `.env` values.
 
