@@ -19,7 +19,7 @@ The work moves through these stages. Stages 3 to 5 repeat many times.
 | 1. Setup | Turn the user's interest into a project; survey data sources; build collectors | `/research-init` | `ResearchOverview.md`, `DataSources.md` |
 | 2. Background | Learn the domain: rules/specs, community lore, prior work | (direct) | `ResearchNotes/Background/<Topic>.md` ([DomainNote](Docs/Templates/DomainNote.md)), `Literature.md` |
 | 3. Free exploration | Propose RQs around the user's axis and analyse many of them | `/rq-cycle` | `ResearchQuestions.md`, `AnalysisResults.md` |
-| 4. Paper themes | Bundle results into paper themes; check novelty against literature; rate value and distance to submission | `/paper-themes` | `PaperThemes.md` |
+| 4. Paper themes | Synthesize several RQ results into paper-level questions (a storyline in which each RQ plays a role; a single RQ is a finding, not a theme); check novelty against literature; rate value and distance to submission | `/paper-themes` | `PaperThemes.md` |
 | 5. Deepening | Plan and run the analyses a chosen theme needs; answer external reviews | `/rq-cycle` (with a theme) | same central documents |
 | 6. Paper package | Literature, paper flow, reproducible notebook for one theme | `/paper-package` | `ResearchNotes/Papers/<ThemeId>/` |
 | 7. Confirmation | Fix hypotheses and tests before new data is read | `/confirmatory-plan` | `Papers/<ThemeId>/ConfirmatoryPlan.md` |
