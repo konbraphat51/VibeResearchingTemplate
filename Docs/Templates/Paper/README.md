@@ -36,7 +36,7 @@ Create as `ResearchNotes/Papers/<ThemeId>/README.md`. It gathers in one folder t
 
 | RQ | Role in the paper | Status |
 | --- | --- | --- |
-| [RQ001](../../AnalysisResults.md#rq001) | main result / robustness / supplement | reviewed |
+| [RQ001](../../Rqs/Rq001to010.md#rq001) | main result / robustness / supplement | reviewed |
 
 ## History
 

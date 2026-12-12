@@ -11,8 +11,7 @@ Templates for the documents written at each research stage. Every template exist
 | [DecisionEntry.md](DecisionEntry.md) | Decisions in `ResearchOverview.md` | all |
 | [DataSourceEntry.md](DataSourceEntry.md) | `DataSources.md` | 1. Setup |
 | [LiteratureEntry.md](LiteratureEntry.md) | `Literature.md` | 2. Background and later |
-| [RqEntry.md](RqEntry.md) | `ResearchQuestions.md` | 3. Free exploration |
-| [AnalysisResultEntry.md](AnalysisResultEntry.md) | `AnalysisResults.md` | 3. Free exploration, 5. Deepening |
+| [RqEntry.md](RqEntry.md) | one section per RQ in a part file of ten RQs, `Rqs/Rq001to010.md`, …, and a row in `ResearchQuestions.md` | 3. Free exploration, 5. Deepening |
 | [PaperThemeEntry.md](PaperThemeEntry.md) | `PaperThemes.md` | 4. Paper themes |
 | [RerunEntry.md](RerunEntry.md) | `PendingReruns.md` | after shared-code fixes |
 
@@ -37,8 +36,8 @@ Templates for the documents written at each research stage. Every template exist
 - One claim per bullet. Intervals as `estimate [lower, upper]`, always with the sample size.
 - Write exploratory results as "was observed", never "confirmed" or "showed".
 - Take numbers only from the official results (`uv run research results show RQnnn`). Mark numbers before review as provisional.
-- Do not repeat other documents; link to the entry (e.g. `AnalysisResults.md#rq042`).
-- Put a lower-case anchor such as `<a id="rq001"></a>` right before an entry's heading, so `AnalysisResults.md#rq001` works even when the heading contains non-ASCII text.
+- Do not repeat other documents; link to the entry (e.g. `Rqs/Rq041to050.md#rq042`).
+- Put a lower-case anchor such as `<a id="rq001"></a>` right before an entry's heading, so `Rqs/Rq001to010.md#rq001` works even when the heading contains non-ASCII text.
 
 ## Labels
 

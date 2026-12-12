@@ -9,7 +9,7 @@ For each theme, add one row to the overview table and one section to `ResearchNo
 ## Findings row (material for themes)
 
 ```markdown
-| [RQ012](AnalysisResults.md#rq012) | <the finding in one sentence> | <status: provisional / reviewed / rejected> | <key of the closest prior work> | <novelty of the finding> | <themes using it: T01, T03 / —> |
+| [RQ012](Rqs/Rq011to020.md#rq012) | <the finding in one sentence> | <status: provisional / reviewed / rejected> | <key of the closest prior work> | <novelty of the finding> | <themes using it: T01, T03 / —> |
 ```
 
 ## Overview table row
@@ -40,7 +40,7 @@ For each theme, add one row to the overview table and one section to `ResearchNo
 
   | RQ | Role in the paper | Main result | Status |
   | --- | --- | --- | --- |
-  | [RQ012](AnalysisResults.md#rq012) | main result / mechanism / boundary condition / rival ruled out / robustness / description | <numbers only for reviewed RQs> | reviewed |
+  | [RQ012](Rqs/Rq011to020.md#rq012) | main result / mechanism / boundary condition / rival ruled out / robustness / description | <numbers only for reviewed RQs> | reviewed |
 
 - **Missing analyses**: analyses the storyline needs but lacks; candidate RQs to add with `/rq-cycle`.
 - **Closest prior work**: key (`Literature.md`) and how the theme's question as a whole differs.

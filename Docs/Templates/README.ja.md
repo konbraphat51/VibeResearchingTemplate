@@ -11,8 +11,7 @@
 | [DecisionEntry.ja.md](DecisionEntry.ja.md) | `ResearchOverview.md` の決定事項 | すべて |
 | [DataSourceEntry.ja.md](DataSourceEntry.ja.md) | `DataSources.md` | 1. 立ち上げ |
 | [LiteratureEntry.ja.md](LiteratureEntry.ja.md) | `Literature.md` | 2. 下地づくり以降 |
-| [RqEntry.ja.md](RqEntry.ja.md) | `ResearchQuestions.md` | 3. 自由探索 |
-| [AnalysisResultEntry.ja.md](AnalysisResultEntry.ja.md) | `AnalysisResults.md` | 3. 自由探索、5. 深掘り |
+| [RqEntry.ja.md](RqEntry.ja.md) | 10 件ずつの分冊（`Rqs/Rq001to010.md`、…）に RQ ごとに 1 節、`ResearchQuestions.md` に索引の 1 行 | 3. 自由探索、5. 深掘り |
 | [PaperThemeEntry.ja.md](PaperThemeEntry.ja.md) | `PaperThemes.md` | 4. 論文テーマ案 |
 | [RerunEntry.ja.md](RerunEntry.ja.md) | `PendingReruns.md` | 共有コードの修正時 |
 
@@ -37,8 +36,8 @@
 - 1 つの箇条に 1 つの主張。区間は `推定値 [下限, 上限]`、標本サイズを必ず添える。
 - 探索の結果は「見られた」と書き、「確かめた」「示した」と書かない。
 - 数値は公式の結果（`uv run research results show RQnnn`）からだけ取る。レビュー前の数値には「暫定」と付ける。
-- 他の文書の内容は繰り返さず、エントリへのリンク（例：`AnalysisResults.md#rq042`）で指す。
-- 節の見出しの直前に `<a id="rq001"></a>` のような小文字のアンカーを置く。見出しに日本語が入っても、`AnalysisResults.md#rq001` でリンクできるようにするため。
+- 他の文書の内容は繰り返さず、エントリへのリンク（例：`Rqs/Rq041to050.md#rq042`）で指す。
+- 節の見出しの直前に `<a id="rq001"></a>` のような小文字のアンカーを置く。見出しに日本語が入っても、`Rqs/Rq001to010.md#rq001` でリンクできるようにするため。
 
 ## ラベル
 
