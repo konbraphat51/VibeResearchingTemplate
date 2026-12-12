@@ -29,6 +29,8 @@ Then start Claude Code in the repository and run `/research-init` with your rese
 /research-init <your research interest>. Can this be explored with open data?
 ```
 
+`/research-init` also fixes the language of the research notes (by default, the language of your prompt): it keeps the English or the Japanese note skeletons in `ResearchNotes/` and deletes the other set.
+
 `CLAUDE.md` is the research extension of the base rules in `CLAUDE.base.md`; Claude Code reads both.
 
 ## Second run and later
@@ -59,9 +61,9 @@ Claude Code skills: `/research-init`, `/rq-cycle`, `/new-rq`, `/paper-themes`, `
 | Path | Contents |
 | --- | --- |
 | `CLAUDE.md`, `CLAUDE.base.md` | Research extension and base rules for Claude Code |
-| `ResearchNotes/` | Central research documents (Japanese by default), background notes, paper packages |
-| `Docs/Templates/` | Templates for every stage's documents |
-| `Docs/AnalysisGotchas.md` | Defect checklist for implementers and reviewers |
+| `ResearchNotes/` | Central research documents, background notes, paper packages (one language per project; skeletons in English and Japanese until `/research-init`) |
+| `Docs/Templates/` | Templates for every stage's documents, in English (`X.md`) and Japanese (`X.ja.md`), with the label table |
+| `Docs/AnalysisGotchas.md` | Defect checklist for implementers and reviewers (Japanese: `.ja.md`) |
 | `Docs/Architecture.md` | Code architecture |
 | `Src/ResearchKit/` | Analysis runner, result store, CLI |
 | `Tests/` | Tests |

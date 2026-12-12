@@ -29,6 +29,8 @@ uv run pytest -q
 /research-init <研究関心>を軸に、オープンデータで探索できそうですか？
 ```
 
+`/research-init` は研究ノートの言語も決めます（既定は依頼の言語）。`ResearchNotes/` の英語と日本語の骨組みのうち、選んだ方を残し、もう一方を消します。
+
 `CLAUDE.md` は `CLAUDE.base.md`（共通の規約）の研究向けの拡張です。Claude Code は両方を読みます。
 
 ## 2 回目以降
@@ -73,9 +75,9 @@ Claude Code を開くと、セッション開始時のフックが git の状態
 | パス | 中身 |
 | --- | --- |
 | `CLAUDE.md`、`CLAUDE.base.md` | Claude Code 向けの研究拡張と共通の規約 |
-| `ResearchNotes/` | 中央文書（既定は日本語）、下地メモ、論文化パッケージ |
-| `Docs/Templates/` | 各段階の文書のテンプレート |
-| `Docs/AnalysisGotchas.md` | 実装者とレビュアーのための欠陥チェックリスト |
+| `ResearchNotes/` | 中央文書、下地メモ、論文化パッケージ（1 つのプロジェクトで 1 言語。`/research-init` までは英語と日本語の骨組みがある） |
+| `Docs/Templates/` | 各段階の文書のテンプレート。英語（`X.md`）と日本語（`X.ja.md`）、ラベルの対応表つき |
+| `Docs/AnalysisGotchas.ja.md` | 実装者とレビュアーのための欠陥チェックリスト（英語版が主） |
 | `Docs/Architecture.ja.md` | コードの構成 |
 | `Src/ResearchKit/` | 分析の実行、結果の保存、CLI |
 | `Tests/` | テスト |
