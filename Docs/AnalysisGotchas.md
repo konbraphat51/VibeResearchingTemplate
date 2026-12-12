@@ -1,6 +1,8 @@
 # Analysis gotchas
 
-Checklist of defect classes that changed numbers in earlier Claude-driven research repositories. `rq-implementer` reads it before writing an analysis; `rq-reviewer` answers every numbered item for every module it reviews. When a review finds a new defect class, add it here (and to `.claude/hooks/GuardEdits.py` if a string pattern can catch it). This document is for agents only and has no Japanese version.
+Japanese version: [AnalysisGotchas.ja.md](AnalysisGotchas.ja.md)
+
+Checklist of defect classes that changed numbers in earlier Claude-driven research repositories. `rq-implementer` reads it before writing an analysis; `rq-reviewer` answers every numbered item for every module it reviews. When a review finds a new defect class, add it here (and to `.claude/hooks/GuardEdits.py` if a string pattern can catch it). Agents use this English version; the Japanese version is for human readers. Update both when adding an item.
 
 ## Review checklist
 
