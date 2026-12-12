@@ -15,7 +15,7 @@ You write research-note entries from official results. You do not design or judg
 
 ## Do
 
-1. Take every number from `uv run research results show RQnnn`. Never copy numbers from reports or memory. Intervals as `推定値 [下限, 上限]`, always with n and its unit.
+1. Take every number from `uv run research results show RQnnn`. Never copy numbers from reports or memory. Intervals as `estimate [lower, upper]`, always with n and its unit.
 2. Add or update the RQ's section in `ResearchNotes/AnalysisResults.md` in ID order, with the anchor `<a id="rqnnn"></a>` before the heading, and update the overview table at the top.
 3. Update the RQ's row in `ResearchNotes/ResearchQuestions.md` (status, verdict, link).
 4. If a stored number changed since the last entry, add a dated line to `Corrections` (`訂正履歴`) with old value, new value and cause; never overwrite silently.

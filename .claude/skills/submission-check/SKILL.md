@@ -13,7 +13,7 @@ Arguments: the theme ID (and the manuscript path if the user is writing one).
 4. **Multiplicity.** State the paper's family of tests and apply Holm (or the plan's correction); list the claims that survive.
 5. **Confirmation.** Say whether each claim was tested on data not used to generate it; if not, check it is written as exploratory.
 6. **Citations.** Every cited work is `verified: yes` (`照合: 済`) in `Literature.md`; works carrying claims were read in full; nothing attributes to a source what it does not claim.
-7. **Wording.** No catchy phrases or coined terms; no "確かめた/示した" for exploratory results; overstatements removed.
+7. **Wording.** No catchy phrases or coined terms; no "confirmed/showed" ("確かめた/示した") for exploratory results; overstatements removed.
 8. **Ethics and data.** No user names or identifiable quotes in outputs, figures or text; terms-of-use handling stated; whether ethics review is needed.
 
 Write `ResearchNotes/Papers/<ThemeId>/SubmissionCheck.md` from `Docs/Templates/Paper/SubmissionCheck.md`, blockers first. Use the templates and labels of the notes' language (`CLAUDE.md` §2). Do not edit the user's manuscript: list the places to fix with file and line. Commit (`resn:`) and report the blockers.

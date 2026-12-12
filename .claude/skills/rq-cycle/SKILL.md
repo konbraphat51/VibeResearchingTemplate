@@ -14,11 +14,11 @@ Work through the steps in order and keep the user informed in one line per step.
 
 ## 1. Ideate
 
-- Record the request as a new batch row in `ResearchQuestions.md` (軸とバッチ): date, axis, size, the user's words.
+- Record the request as a new batch row in `ResearchQuestions.md` ("Axes and batches"): date, axis, size, the user's words.
 - Propose RQs up to the requested size (default 8 per round). Each needs the fields of `Docs/Templates/RqEntry.md`. Use the templates and labels of the notes' language (`CLAUDE.md` §2). Reject duplicates of existing rows. Prefer questions whose null result is informative.
 - When asked for "new approaches", vary the data cut, the theory or the method, and say which.
-- When deepening a paper theme, derive RQs from its 残作業 and its likely referee objections.
-- Add the rows (状態 `提案`) and proposal sections, and commit (`resn:`).
+- When deepening a paper theme, derive RQs from its remaining work and its likely referee objections.
+- Add the rows (status `proposed`) and proposal sections, and commit (`resn:`).
 
 ## 2. Literature (parallel with 3)
 
@@ -28,7 +28,7 @@ Work through the steps in order and keep the user informed in one line per step.
 
 - One `rq-implementer` per one or two related RQs. Brief only the RQ-specific part: ID, question, hypotheses, literature keys, design sketch, figure name.
 - Shared helpers needed by several RQs: build them first yourself, or give them to one agent and let the others wait.
-- Set rows to `実施中`.
+- Set rows to `in progress`.
 
 ## 4. Review (parallel)
 
@@ -46,7 +46,7 @@ Work through the steps in order and keep the user informed in one line per step.
 ## 6. Notes
 
 - `note-writer` (or yourself) writes each reviewed RQ into `AnalysisResults.md` and updates its row in `ResearchQuestions.md`.
-- Update `AnalysisResults.md` 横断的に見えたこと if the batch shows a cross-cutting pattern.
+- Update `AnalysisResults.md` "Seen across RQs" if the batch shows a cross-cutting pattern.
 - If a result bears on a paper theme, update that theme's evidence and distance in `PaperThemes.md` (numbers only from reviewed RQs).
 
 ## 7. Commit and report

@@ -10,7 +10,7 @@ The essence of this stage is **synthesis**. A paper theme is not an RQ with a ne
 ## 1. Collect the findings (input)
 
 - Read the overview tables of `AnalysisResults.md` and `PaperThemes.md`, and the sections of the RQs that look promising (Grep `## RQnnn`).
-- Fill or update the 知見の一覧 table in `PaperThemes.md`: one line per finding (RQ, the finding in one sentence, status, closest prior work, per-finding novelty). Retracted or null findings stay in the list; they can bound a theme.
+- Fill or update the "Findings" table in `PaperThemes.md`: one line per finding (RQ, the finding in one sentence, status, closest prior work, per-finding novelty). Retracted or null findings stay in the list; they can bound a theme.
 
 ## 2. Synthesize (the main step)
 
@@ -22,7 +22,7 @@ The essence of this stage is **synthesis**. A paper theme is not an RQ with a ne
   - **a shared theoretical question** in the literature that several findings bear on.
 - For each candidate, write the paper-level question and the storyline: which RQ is the main result, which shows the mechanism, which sets the boundary, which rules out the rival explanations, which checks robustness.
 - Identify the gaps: the analyses the storyline still needs to hold. They are the theme's remaining work and the next RQs for `/rq-cycle`.
-- A theme normally rests on three or more RQs in different roles. A theme resting on one RQ is a **single finding**, not a theme: either find or propose RQs that extend it into a storyline, or list it as material in 知見の一覧 without presenting it as a paper.
+- A theme normally rests on three or more RQs in different roles. A theme resting on one RQ is a **single finding**, not a theme: either find or propose RQs that extend it into a storyline, or list it as material in "Findings" without presenting it as a paper.
 - One RQ may serve several themes. "One claim per paper" means one central claim that the RQs support together, not one RQ per paper; if a candidate has two central claims, split it or choose one.
 - Include immature directions that more analysis could grow, if the user did not restrict to ready ones.
 - If the user named a theme they want (e.g. a specific argument), build its storyline from the findings and say honestly what the data can and cannot support.
@@ -30,19 +30,19 @@ The essence of this stage is **synthesis**. A paper theme is not an RQ with a ne
 ## 3. Literature and novelty
 
 - Brief one `literature-checker` (or do it yourself in single-agent mode) per cluster of themes: closest prior work for the theme's question as a whole, what is new, works that contradict.
-- Judge novelty per theme: 新規 / 新規寄り / 部分的に新規 / 既知（追試）. A theme built from individually known findings can still be new if their combination answers an open question; say why.
+- Judge novelty per theme: new / mostly new / partly new / known (replication). A theme built from individually known findings can still be new if their combination answers an open question; say why.
 
 ## 4. Rate
 
-- Value (★★★/★★/★) on academic merit of the theme as a whole, not of its best single RQ. Distance to submission (近/中/遠/棄却) from the evidence: reviewed or not, replicated or not, exploratory or confirmatory, sample size, known weaknesses.
+- Value (★★★/★★/★) on academic merit of the theme as a whole, not of its best single RQ. Distance to submission (near / medium / far / rejected) from the evidence: reviewed or not, replicated or not, exploratory or confirmatory, sample size, known weaknesses.
 - Write the likely referee objections and the remaining work concretely (analyses, data, literature, confirmation).
 - Check every number you cite comes from a reviewed RQ.
 
 ## 5. Write
 
 - Update `ResearchNotes/PaperThemes.md` following `Docs/Templates/PaperThemeEntry.md` (or `.ja.md`, per the notes' language): findings list, overview table, maturity table, common issues, recommended path (separate value from scheduling), and one section per theme with its storyline and the role of each RQ.
-- Review all existing themes, not only new ones; update their verdicts and history. Never delete a theme: set `取り下げ` with the reason so it does not come back.
-- Set each RQ's テーマ column in `ResearchQuestions.md`.
+- Review all existing themes, not only new ones; update their verdicts and history. Never delete a theme: set `withdrawn` with the reason so it does not come back.
+- Set each RQ's "Themes" column in `ResearchQuestions.md`.
 - Commit (`resn:`).
 
 ## 6. Report

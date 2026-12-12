@@ -31,4 +31,4 @@ Arguments: the theme ID.
 
 ## 5. Deviations
 
-- After the freeze, record any deviation with date, content and reason in the plan's 逸脱 section; report affected tests as exploratory.
+- After the freeze, record any deviation with date, content and reason in the plan's "Deviations" section; report affected tests as exploratory.

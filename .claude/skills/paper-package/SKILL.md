@@ -40,6 +40,6 @@ Arguments: the theme ID (e.g. `T03`) and, if given, the version and format (e.g.
 
 ## 7. Commit and report
 
-- Update the theme's status in `PaperThemes.md` (`論文化中`) and the table in `ResearchNotes/Papers/README.md`. Commit each file (`resn:`).
+- Update the theme's status in `PaperThemes.md` (`packaging`) and the table in `ResearchNotes/Papers/README.md`. Commit each file (`resn:`).
 - Report: the claims, the figures, open weaknesses, works to fetch by hand, and whether a confirmatory plan is advisable (`/confirmatory-plan`).
 - Never edit the user's manuscript files.
