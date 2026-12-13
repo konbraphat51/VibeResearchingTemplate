@@ -16,4 +16,4 @@ Arguments: the theme ID (and the manuscript path if the user is writing one).
 7. **Wording.** No catchy phrases or coined terms; no "confirmed/showed" ("確かめた/示した") for exploratory results; overstatements removed.
 8. **Ethics and data.** No user names or identifiable quotes in outputs, figures or text; terms-of-use handling stated; whether ethics review is needed.
 
-Write `ResearchNotes/Papers/<ThemeId>/SubmissionCheck.md` from `Docs/Templates/Paper/SubmissionCheck.md`, blockers first. Use the templates and labels of the notes' language (`CLAUDE.md` §2). Do not edit the user's manuscript: list the places to fix with file and line. Commit (`resn:`) and report the blockers.
+Write `ResearchNotes/Papers/<ThemeId>/SubmissionCheck.md` from `Templates/Paper/SubmissionCheck.md`, blockers first. Use the templates and labels of the notes' language (`CLAUDE.md` §2). Do not edit the user's manuscript: list the places to fix with file and line. Commit (`resn:`) and report the blockers.

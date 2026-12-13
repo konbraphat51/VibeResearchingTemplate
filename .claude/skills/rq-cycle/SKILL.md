@@ -15,7 +15,7 @@ Work through the steps in order and keep the user informed in one line per step.
 ## 1. Ideate
 
 - Record the request as a new batch row in `ResearchQuestions.md` ("Axes and batches"): date, axis, size, the user's words.
-- Propose RQs up to the requested size (default 8 per round). Each needs the fields of `Docs/Templates/RqEntry.md`, written as its section in the part file of ten RQs (`Rqs/`), including its value. Use the templates and labels of the notes' language (`CLAUDE.md` §2). Reject duplicates of existing rows. Prefer questions whose null result is informative.
+- Propose RQs up to the requested size (default 8 per round). Each needs the fields of `Templates/RqEntry.md`, written as its section in the part file of ten RQs (`Rqs/`), including its value. Use the templates and labels of the notes' language (`CLAUDE.md` §2). Reject duplicates of existing rows. Prefer questions whose null result is informative.
 - When asked for "new approaches", vary the data cut, the theory or the method, and say which.
 - When deepening a paper theme, derive RQs from its remaining work and its likely referee objections.
 - Add the rows (status `proposed`) and proposal sections, and commit (`resn:`).

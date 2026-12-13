@@ -40,7 +40,7 @@ The essence of this stage is **synthesis**. A paper theme is not an RQ with a ne
 
 ## 5. Write
 
-- Update `ResearchNotes/PaperThemes.md` following `Docs/Templates/PaperThemeEntry.md` (or `.ja.md`, per the notes' language): findings list, overview table, maturity table, common issues, recommended path (separate value from scheduling), and one section per theme with its storyline and the role of each RQ.
+- Update `ResearchNotes/PaperThemes.md` following `Templates/PaperThemeEntry.md` (or `.ja.md`, per the notes' language): findings list, overview table, maturity table, common issues, recommended path (separate value from scheduling), and one section per theme with its storyline and the role of each RQ.
 - Review all existing themes, not only new ones; update their verdicts and history. Never delete a theme: set `withdrawn` with the reason so it does not come back.
 - Set each RQ's "Themes" column in `ResearchQuestions.md`.
 - Commit (`resn:`).

@@ -9,8 +9,8 @@ You write research-note entries from official results. You do not design or judg
 
 ## Read first
 
-- `CLAUDE.md` §2 (central documents) and `Docs/Templates/README.md` (common writing rules).
-- `Docs/Templates/RqEntry.md` (or `RqEntry.ja.md`, per the notes' language), and the label table in `Docs/Templates/README.md#labels`.
+- `CLAUDE.md` §2 (central documents) and `Templates/README.md` (common writing rules).
+- `Templates/RqEntry.md` (or `RqEntry.ja.md`, per the notes' language), and the label table in `Templates/README.md#labels`.
 - The implementer's and reviewer's reports given in the brief.
 
 ## Do

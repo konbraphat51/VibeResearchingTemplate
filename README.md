@@ -63,7 +63,7 @@ Claude Code skills: `/research-init`, `/rq-cycle`, `/new-rq`, `/paper-themes`, `
 | `CLAUDE.md`, `CLAUDE.base.md` | Research extension and base rules for Claude Code |
 | `Templates/ResearchNotes/` | Skeletons of the research notes in English and Japanese; `/research-init` copies one language to `ResearchNotes/` |
 | `ResearchNotes/` | Created by `/research-init`: central research documents, background notes, paper packages (one language per project) |
-| `Docs/Templates/` | Templates for every stage's documents, in English (`X.md`) and Japanese (`X.ja.md`), with the label table |
+| `Templates/` | Templates for every stage's documents, in English (`X.md`) and Japanese (`X.ja.md`), with the label table |
 | `Docs/AnalysisGotchas.md` | Defect checklist for implementers and reviewers (Japanese: `.ja.md`) |
 | `Docs/Architecture.md` | Code architecture |
 | `Src/ResearchKit/` | Analysis runner, result store, CLI |

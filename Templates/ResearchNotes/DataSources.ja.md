@@ -2,7 +2,7 @@
 
 この研究で調べた・使うデータ源を 1 か所で管理する。採用しなかったデータ源も、理由とともに残す。分かった制限（レート制限、仕様変更、遮断）は、見つけた日に追記する。
 
-書式は [Docs/Templates/DataSourceEntry.ja.md](../../Docs/Templates/DataSourceEntry.ja.md)。
+書式は [Templates/DataSourceEntry.ja.md](../../Templates/DataSourceEntry.ja.md)。
 
 ## 一覧
 

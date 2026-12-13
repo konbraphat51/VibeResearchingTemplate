@@ -1,6 +1,6 @@
 # 研究ノート
 
-研究の記録を置くフォルダ。主な記録は日付で分けず、下の中央文書を更新して使う。書式は [Docs/Templates/](../../Docs/Templates/README.ja.md) にある。
+研究の記録を置くフォルダ。主な記録は日付で分けず、下の中央文書を更新して使う。書式は [Templates/](../../Templates/README.ja.md) にある。
 
 ## 中央文書
 

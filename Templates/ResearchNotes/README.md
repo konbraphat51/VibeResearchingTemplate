@@ -1,6 +1,6 @@
 # Research notes
 
-The folder for research records. The main records are not split by date; update the central documents below. Formats are in [Docs/Templates/](../../Docs/Templates/README.md).
+The folder for research records. The main records are not split by date; update the central documents below. Formats are in [Templates/](../../Templates/README.md).
 
 ## Central documents
 

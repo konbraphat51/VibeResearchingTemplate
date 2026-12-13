@@ -17,7 +17,7 @@ The work moves through these stages. Stages 3 to 5 repeat many times.
 | Stage | What | Skill | Output |
 | --- | --- | --- | --- |
 | 1. Setup | Turn the user's interest into a project; survey data sources; build collectors | `/research-init` | `ResearchOverview.md`, `DataSources.md` |
-| 2. Background | Learn the domain: rules/specs, community lore, prior work | (direct) | `ResearchNotes/Background/<Topic>.md` ([DomainNote](Docs/Templates/DomainNote.md)), `Literature.md` |
+| 2. Background | Learn the domain: rules/specs, community lore, prior work | (direct) | `ResearchNotes/Background/<Topic>.md` ([DomainNote](Templates/DomainNote.md)), `Literature.md` |
 | 3. Free exploration | Propose RQs around the user's axis and analyse many of them | `/rq-cycle` | `ResearchQuestions.md`, `Rqs/Rq001to010.md`, … |
 | 4. Paper themes | Synthesize several RQ results into paper-level questions (a storyline in which each RQ plays a role; a single RQ is a finding, not a theme); check novelty against literature; rate value and distance to submission | `/paper-themes` | `PaperThemes.md` |
 | 5. Deepening | Plan and run the analyses a chosen theme needs; answer external reviews | `/rq-cycle` (with a theme) | same central documents |
@@ -33,13 +33,13 @@ The main research records are **one document each**, updated in place. Do not sp
 
 | Document | Holds | Entry template |
 | --- | --- | --- |
-| `ResearchNotes/ResearchOverview.md` | interest, scope, data, decision log, current state, open work | [DecisionEntry](Docs/Templates/DecisionEntry.md) |
-| `ResearchNotes/ResearchQuestions.md` | index of every RQ (one row each), batches, findings across RQs | [RqEntry](Docs/Templates/RqEntry.md) |
-| `ResearchNotes/Rqs/Rq001to010.md`, … | one section per RQ holding question, value, method, results, interpretation and implications; **ten RQs per file** | [RqEntry](Docs/Templates/RqEntry.md) |
-| `ResearchNotes/PaperThemes.md` | every paper theme with value, novelty and distance to submission | [PaperThemeEntry](Docs/Templates/PaperThemeEntry.md) |
-| `ResearchNotes/Literature.md` | every verified work and the works the user must fetch by hand | [LiteratureEntry](Docs/Templates/LiteratureEntry.md) |
-| `ResearchNotes/DataSources.md` | data sources, access, limits, terms of use | [DataSourceEntry](Docs/Templates/DataSourceEntry.md) |
-| `ResearchNotes/PendingReruns.md` | shared-code fixes whose dependent RQs are not yet re-run | [RerunEntry](Docs/Templates/RerunEntry.md) |
+| `ResearchNotes/ResearchOverview.md` | interest, scope, data, decision log, current state, open work | [DecisionEntry](Templates/DecisionEntry.md) |
+| `ResearchNotes/ResearchQuestions.md` | index of every RQ (one row each), batches, findings across RQs | [RqEntry](Templates/RqEntry.md) |
+| `ResearchNotes/Rqs/Rq001to010.md`, … | one section per RQ holding question, value, method, results, interpretation and implications; **ten RQs per file** | [RqEntry](Templates/RqEntry.md) |
+| `ResearchNotes/PaperThemes.md` | every paper theme with value, novelty and distance to submission | [PaperThemeEntry](Templates/PaperThemeEntry.md) |
+| `ResearchNotes/Literature.md` | every verified work and the works the user must fetch by hand | [LiteratureEntry](Templates/LiteratureEntry.md) |
+| `ResearchNotes/DataSources.md` | data sources, access, limits, terms of use | [DataSourceEntry](Templates/DataSourceEntry.md) |
+| `ResearchNotes/PendingReruns.md` | shared-code fixes whose dependent RQs are not yet re-run | [RerunEntry](Templates/RerunEntry.md) |
 
 Rules:
 
@@ -49,8 +49,8 @@ Rules:
 - Do not rewrite a past result silently. A changed number goes into the entry's `Corrections` (`訂正履歴`) section with the date, the old and new value and the cause.
 - These files grow large. Read them by locating headings (`Grep "^## RQ042"`) and reading that range, not the whole file.
 - One fact lives in one place. Other documents link to the entry (`Rqs/Rq041to050.md#rq042`) instead of repeating numbers.
-- **Languages.** System documents in `Docs/`, including every template in `Docs/Templates/` and `Docs/AnalysisGotchas.md`, follow the base rule: English `X.md` (primary) and Japanese `X.ja.md`. Research notes are written in one language, chosen at `/research-init` (default: the language of the user's prompt), recorded as a `DEC-` entry and kept for the whole project. `/research-init` creates `ResearchNotes/` from that language's skeletons in `Templates/ResearchNotes/` (as `X.md`) and removes the skeletons. Use the templates of the notes' language (`X.ja.md` for Japanese notes).
-- **Labels.** Fixed labels in tables and status fields (RQ status, verdict, novelty, distance, section names…) come from the label table in [Docs/Templates/README.md](Docs/Templates/README.md#labels), in the notes' language. This file and the agent and skill definitions name labels in English; use the matching label of the notes' language.
+- **Languages.** System documents in `Docs/`, including every template in `Templates/` and `Docs/AnalysisGotchas.md`, follow the base rule: English `X.md` (primary) and Japanese `X.ja.md`. Research notes are written in one language, chosen at `/research-init` (default: the language of the user's prompt), recorded as a `DEC-` entry and kept for the whole project. `/research-init` creates `ResearchNotes/` from that language's skeletons in `Templates/ResearchNotes/` (as `X.md`) and removes the skeletons. Use the templates of the notes' language (`X.ja.md` for Japanese notes).
+- **Labels.** Fixed labels in tables and status fields (RQ status, verdict, novelty, distance, section names…) come from the label table in [Templates/README.md](Templates/README.md#labels), in the notes' language. This file and the agent and skill definitions name labels in English; use the matching label of the notes' language.
 
 ## 3. Rules for research quality
 
@@ -89,7 +89,7 @@ Rules:
 - **Progress questions** ("現在の状況は？"): answer with what is running and why, what finished since the last report (with key results), what is blocked, and an estimate of the time left. Not only a percentage.
 - **"自由に分析" requests** give an axis and a size (a count or hours). Keep to the axis; when the RQs drift from it, say so. When a batch ends, list the remaining candidate RQs so the user can approve them at once.
 - **Delegated decisions** ("判断は任せます"): decide, add a `DEC-` entry marked `delegated` (`委任`) with the reason, and report it. Never decide on the user's behalf: freezing a confirmatory plan, starting confirmatory collection, codebook text, push, PR, posting to GitHub or anything public, deleting raw data.
-- **Requests written by another agent** (pasted 依頼書): treat the listed decisions as the user's decisions, follow the shared rules, and record them as `DEC-` entries. Template for writing such a request: [AgentRequest](Docs/Templates/AgentRequest.md).
+- **Requests written by another agent** (pasted 依頼書): treat the listed decisions as the user's decisions, follow the shared rules, and record them as `DEC-` entries. Template for writing such a request: [AgentRequest](Templates/AgentRequest.md).
 - When the user's question exposes an overstatement, a wrong reading of a source or a convenience that became the design, say so plainly, fix it everywhere it appears, and add a rule if it can recur.
 - Do not edit the user's manuscript files (e.g. `Writing/**/*.tex`) unless asked; point out problems instead.
 

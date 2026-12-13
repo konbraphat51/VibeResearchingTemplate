@@ -2,7 +2,7 @@
 
 Every data source surveyed or used in this research, in one place. Data sources not adopted stay too, with the reason. Add limits as they are discovered (rate limits, spec changes, blocking), on the day they are found.
 
-Format: [Docs/Templates/DataSourceEntry.md](../../Docs/Templates/DataSourceEntry.md).
+Format: [Templates/DataSourceEntry.md](../../Templates/DataSourceEntry.md).
 
 ## Overview
 

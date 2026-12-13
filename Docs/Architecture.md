@@ -10,7 +10,7 @@ flowchart LR
   Claude -- skills --> Skills[".claude/skills"]
   Claude -- delegates --> Agents[".claude/agents<br/>rq-implementer / rq-reviewer<br/>literature-checker / note-writer"]
   Claude -- writes --> Notes["ResearchNotes/<br/>central documents"]
-  Templates["Docs/Templates"] -. format .-> Notes
+  Templates["Templates"] -. format .-> Notes
   Agents -- code --> Src["Src/ResearchKit/Analyses"]
   Src -- research analyze --> Results["DATA_ROOT/Results/Results.json"]
   Results -- results show --> Notes

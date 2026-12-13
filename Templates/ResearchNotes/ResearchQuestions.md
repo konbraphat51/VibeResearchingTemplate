@@ -2,7 +2,7 @@
 
 Index of every RQ of this research, from proposal to verdict. One row per RQ. The full entry of an RQ (question, value, method, results, interpretation and implications) is one section in a part file of ten RQs under [Rqs/](Rqs/README.md).
 
-Format: [Docs/Templates/RqEntry.md](../../Docs/Templates/RqEntry.md). IDs run from `RQ001` and are never reused.
+Format: [Templates/RqEntry.md](../../Templates/RqEntry.md). IDs run from `RQ001` and are never reused.
 
 ## Index
 

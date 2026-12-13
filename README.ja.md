@@ -77,7 +77,7 @@ Claude Code を開くと、セッション開始時のフックが git の状態
 | `CLAUDE.md`、`CLAUDE.base.md` | Claude Code 向けの研究拡張と共通の規約 |
 | `Templates/ResearchNotes/` | 研究ノートの骨組み（英語と日本語）。`/research-init` が選んだ言語を `ResearchNotes/` にコピーする |
 | `ResearchNotes/` | `/research-init` が作る。中央文書、下地メモ、論文化パッケージ（1 つのプロジェクトで 1 言語） |
-| `Docs/Templates/` | 各段階の文書のテンプレート。英語（`X.md`）と日本語（`X.ja.md`）、ラベルの対応表つき |
+| `Templates/` | 各段階の文書のテンプレート。英語（`X.md`）と日本語（`X.ja.md`）、ラベルの対応表つき |
 | `Docs/AnalysisGotchas.ja.md` | 実装者とレビュアーのための欠陥チェックリスト（英語版が主） |
 | `Docs/Architecture.ja.md` | コードの構成 |
 | `Src/ResearchKit/` | 分析の実行、結果の保存、CLI |

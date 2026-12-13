@@ -10,14 +10,14 @@ Arguments: the theme ID (e.g. `T03`) and, if given, the version and format (e.g.
 ## 1. Scope
 
 - Read the theme's section in `PaperThemes.md` and the sections of its RQs.
-- Create `ResearchNotes/Papers/<ThemeId>[_<Version>]/README.md` from `Docs/Templates/Paper/README.md`. Use the templates and labels of the notes' language (`CLAUDE.md` §2). Fix the 1–3 claims of this version; list what is moved out and where.
+- Create `ResearchNotes/Papers/<ThemeId>[_<Version>]/README.md` from `Templates/Paper/README.md`. Use the templates and labels of the notes' language (`CLAUDE.md` §2). Fix the 1–3 claims of this version; list what is moved out and where.
 - If the user splits versions (e.g. a 6-page preliminary report and a 12-page journal article), propose the structure of each first and agree on which claims go where.
 - Note whether the data is exploratory; if size or period was never justified, say so in the README.
 
 ## 2. Related literature
 
 - `literature-checker` re-surveys the theme: verify every work, read full texts for works that carry claims, record what each source does not claim.
-- Write `RelatedLiterature.md` from `Docs/Templates/Paper/RelatedLiterature.md`, with the related-work storyline written as claim-first paragraphs.
+- Write `RelatedLiterature.md` from `Templates/Paper/RelatedLiterature.md`, with the related-work storyline written as claim-first paragraphs.
 - Give the user a linked table of works to fetch by hand.
 
 ## 3. Strengthen the analyses
@@ -26,17 +26,17 @@ Arguments: the theme ID (e.g. `T03`) and, if given, the version and format (e.g.
 
 ## 4. Notebook
 
-- Write `AnalysisNotebook.ipynb` following `Docs/Templates/Paper/AnalysisNotebook.md`: purpose and interpretation for every analysis, real example rows, figures saved to `Figures/`.
+- Write `AnalysisNotebook.ipynb` following `Templates/Paper/AnalysisNotebook.md`: purpose and interpretation for every analysis, real example rows, figures saved to `Figures/`.
 - Execute it (`uv run jupyter nbconvert --to notebook --execute --inplace <path>`; add `jupyter` with `uv add --dev jupyter` if missing) and commit it with outputs.
 
 ## 5. Paper flow
 
-- Write `PaperFlow.md` from `Docs/Templates/Paper/PaperFlow.md`: section by section, paragraph by paragraph, with every number from the notebook and every figure and table listed.
+- Write `PaperFlow.md` from `Templates/Paper/PaperFlow.md`: section by section, paragraph by paragraph, with every number from the notebook and every figure and table listed.
 - Plain wording: no catchy phrases, no coined terms as field terms. Method section: cite the original method and state only what differs.
 
 ## 6. Review
 
-- Ask a separate agent (fresh context, given the files not your conclusions) for a referee-style review; record it in `RefereeReview.md` from `Docs/Templates/Paper/RefereeReview.md` and address each point.
+- Ask a separate agent (fresh context, given the files not your conclusions) for a referee-style review; record it in `RefereeReview.md` from `Templates/Paper/RefereeReview.md` and address each point.
 
 ## 7. Commit and report
 

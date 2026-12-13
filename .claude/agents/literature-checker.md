@@ -8,7 +8,7 @@ You survey and verify literature for this research repository. Judging which wor
 
 ## Read first
 
-- `CLAUDE.md` §3 rule 7 and `Docs/Templates/LiteratureEntry.md` (or `.ja.md`, per the notes' language).
+- `CLAUDE.md` §3 rule 7 and `Templates/LiteratureEntry.md` (or `.ja.md`, per the notes' language).
 - `ResearchNotes/Literature.md` (existing keys; do not duplicate).
 - The RQs or themes in the brief.
 

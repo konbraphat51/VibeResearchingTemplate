@@ -12,9 +12,9 @@ Keep the user informed in one line per step.
 Research notes are written in one language for the whole project. Default to the language of the user's prompt; ask only if the user's messages mix languages.
 
 - The note skeletons live in `Templates/ResearchNotes/`, in English (`X.md`) and Japanese (`X.ja.md`). Copy the chosen language's set into `ResearchNotes/` (create it) with the same sub-folders. **Japanese:** copy each `X.ja.md` as `X.md`. **English:** copy each `X.md` and skip every `X.ja.md`. Notes then link each other as `X.md`.
-- In the copies, shorten the template-relative links by one level: replace `](../../Docs/` with `](../Docs/` and `](../../../Docs/` with `](../../Docs/`.
-- Then delete `Templates/` (`git rm -r`); the skeletons are no longer needed.
-- From now on use the templates of that language (`Docs/Templates/X.ja.md` for Japanese) and the labels of that language from the label table in `Docs/Templates/README.md#labels`.
+- In the copies, shorten the template-relative links by one level: replace `](../../Templates/` with `](../Templates/` and `](../../../Templates/` with `](../../Templates/`.
+- Then delete `Templates/ResearchNotes/` (`git rm -r`); keep the rest of `Templates/`, which holds the entry templates used all project long.
+- From now on use the templates of that language (`Templates/X.ja.md` for Japanese) and the labels of that language from the label table in `Templates/README.md#labels`.
 - Commit (`resn: create research notes in <language>`). Record the choice as `DEC-001` in step 1.
 
 ## 1. Record the interest
@@ -29,7 +29,7 @@ Research notes are written in one language for the whole project. Default to the
 
 ## 3. Survey data sources
 
-- For each candidate source add an entry to `ResearchNotes/DataSources.md` (template `Docs/Templates/DataSourceEntry.md`, or `.ja.md`): access method, period, size, limits, terms of use, sampling bias.
+- For each candidate source add an entry to `ResearchNotes/DataSources.md` (template `Templates/DataSourceEntry.md`, or `.ja.md`): access method, period, size, limits, terms of use, sampling bias.
 - Probe each source with one small request before building a collector. Record rate limits as you find them.
 - If credentials are needed, add the variable names to `.env.example` and ask the user to put the values in `.env`. Never read or print `.env` values.
 

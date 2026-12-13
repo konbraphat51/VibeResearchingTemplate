@@ -2,7 +2,7 @@
 
 Every work used in this research, in one place. Only works marked "verified: yes" may be cited. Full-text PDFs go in `Data/Papers/<Key>.pdf`, outside git.
 
-Format: [Docs/Templates/LiteratureEntry.md](../../Docs/Templates/LiteratureEntry.md).
+Format: [Templates/LiteratureEntry.md](../../Templates/LiteratureEntry.md).
 
 ## Works
 

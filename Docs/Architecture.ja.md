@@ -10,7 +10,7 @@ flowchart LR
   Claude -- スキル --> Skills[".claude/skills"]
   Claude -- 委任 --> Agents[".claude/agents<br/>rq-implementer / rq-reviewer<br/>literature-checker / note-writer"]
   Claude -- 執筆 --> Notes["ResearchNotes/<br/>中央文書"]
-  Templates["Docs/Templates"] -. 書式 .-> Notes
+  Templates["Templates"] -. 書式 .-> Notes
   Agents -- コード --> Src["Src/ResearchKit/Analyses"]
   Src -- research analyze --> Results["DATA_ROOT/Results/Results.json"]
   Results -- results show --> Notes

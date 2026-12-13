@@ -2,7 +2,7 @@
 
 この研究で立てたすべての RQ の索引（提案から判定まで）。1 RQ につき 1 行。RQ ごとの全体（問い・価値・方法・結果・解釈と含意）は、[Rqs/](Rqs/README.md) の 10 件ずつの分冊に、1 RQ 1 節で書く。
 
-書式は [Docs/Templates/RqEntry.ja.md](../../Docs/Templates/RqEntry.ja.md)。番号は `RQ001` から通しで振り、使い回さない。
+書式は [Templates/RqEntry.ja.md](../../Templates/RqEntry.ja.md)。番号は `RQ001` から通しで振り、使い回さない。
 
 ## 索引
 
