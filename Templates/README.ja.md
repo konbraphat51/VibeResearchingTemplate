@@ -2,13 +2,34 @@
 
 英語版（主）: [README.md](README.md)
 
-研究の各段階で作る文書のテンプレートです。すべてのテンプレートに英語版（`X.md`、主）と日本語版（`X.ja.md`、副）があります。プロジェクトの研究ノートの言語（`/research-init` で決める）に合わせて使います。使い方の全体は [CLAUDE.md](../CLAUDE.md) の 1〜2 章にあります。
+研究プロジェクトの文書のテンプレートをすべて集めたフォルダです。どれも英語版（`X.md`、主）と日本語版（`X.ja.md`、副）があります。プロジェクトの研究ノートの言語（`/research-init` で決める）に合わせて使います。使い方の全体は [CLAUDE.md](../CLAUDE.md) の 1〜2 章にあります。
 
-## 研究ノートの骨組み
+テンプレートは 3 種類あります。
 
-[ResearchNotes/](ResearchNotes/README.ja.md) に `ResearchNotes/` フォルダ全体の骨組みがあります。`/research-init` が選んだ言語の組を `ResearchNotes/` にコピーし、`Templates/ResearchNotes/` を削除します。骨組み内のこれらのテンプレートへのリンクは骨組みの場所からの相対で書いてあり、コピーのときに 1 階層ぶん短くします。
+| 種類 | 場所 | 内容 | 使う時 |
+| --- | --- | --- | --- |
+| 骨組み | [ResearchNotes/](ResearchNotes/README.ja.md) | `ResearchNotes/` を構成する、空の中央文書とフォルダ README | `/research-init` で 1 回だけ。その後フォルダごと削除する |
+| 項目のテンプレート | `Templates/*Entry.ja.md` | 中央文書に追記する 1 項目（RQ、決定事項、文献など）の書式 | 項目を足すたび |
+| 文書のテンプレート | `Templates/DomainNote.ja.md`、`Paper/`、`AgentRequest.ja.md`、`Handoff.ja.md` | 1 ファイルとして作る文書の書式 | そのファイルを作るたび |
 
-## 中央文書のエントリ（`ResearchNotes/` の 1 つの文書に追記する）
+## 1. `ResearchNotes/` の骨組み（`Templates/ResearchNotes/`）
+
+`/research-init` が、選んだ言語の組を `ResearchNotes/` にコピーし（日本語なら `X.ja.md` を `X.md` にする）、`Templates/ResearchNotes/` を削除します。骨組み内の項目テンプレートへのリンクは骨組みの場所からの相対で書いてあり、コピーのときに 1 階層ぶん短くします。
+
+| 骨組み | 変換先 | 書く内容 | 項目のテンプレート |
+| --- | --- | --- | --- |
+| [ResearchNotes/README.ja.md](ResearchNotes/README.ja.md) | `ResearchNotes/README.md` | フォルダの案内（中央文書とサブフォルダ） | – |
+| [ResearchNotes/ResearchOverview.ja.md](ResearchNotes/ResearchOverview.ja.md) | `ResearchNotes/ResearchOverview.md` | 関心、範囲、データ、決定事項、現在の状況、未了の作業（最初に読む） | [DecisionEntry](DecisionEntry.ja.md) |
+| [ResearchNotes/ResearchQuestions.ja.md](ResearchNotes/ResearchQuestions.ja.md) | `ResearchNotes/ResearchQuestions.md` | 全 RQ の索引（1 件 1 行）、バッチ、RQ 横断の知見 | [RqEntry](RqEntry.ja.md) |
+| [ResearchNotes/PaperThemes.ja.md](ResearchNotes/PaperThemes.ja.md) | `ResearchNotes/PaperThemes.md` | 全論文テーマの価値・新規性・投稿までの距離 | [PaperThemeEntry](PaperThemeEntry.ja.md) |
+| [ResearchNotes/Literature.ja.md](ResearchNotes/Literature.ja.md) | `ResearchNotes/Literature.md` | 照合済みの文献と、手で取得してもらう文献の一覧 | [LiteratureEntry](LiteratureEntry.ja.md) |
+| [ResearchNotes/DataSources.ja.md](ResearchNotes/DataSources.ja.md) | `ResearchNotes/DataSources.md` | データ源、取得方法、制約、利用条件 | [DataSourceEntry](DataSourceEntry.ja.md) |
+| [ResearchNotes/PendingReruns.ja.md](ResearchNotes/PendingReruns.ja.md) | `ResearchNotes/PendingReruns.md` | 共有コードの修正後、まだ再実行していない RQ の台帳 | [RerunEntry](RerunEntry.ja.md) |
+| [ResearchNotes/Rqs/README.ja.md](ResearchNotes/Rqs/README.ja.md) | `ResearchNotes/Rqs/README.md` | RQ 分冊（`Rq001to010.md`、…）の案内。最初の分冊は最初の RQ とともに作る | [RqEntry](RqEntry.ja.md) |
+| [ResearchNotes/Background/README.ja.md](ResearchNotes/Background/README.ja.md) | `ResearchNotes/Background/README.md` | 下地メモ（話題ごとに 1 ファイル）の案内 | [DomainNote](DomainNote.ja.md) |
+| [ResearchNotes/Papers/README.ja.md](ResearchNotes/Papers/README.ja.md) | `ResearchNotes/Papers/README.md` | 論文化パッケージ（テーマごとに 1 フォルダ）の案内 | [Paper/](Paper/README.ja.md) |
+
+## 2. 項目のテンプレート（`ResearchNotes/` の 1 つの文書に追記する）
 
 | テンプレート | 追記先 | 段階 |
 | --- | --- | --- |
@@ -19,7 +40,7 @@
 | [PaperThemeEntry.ja.md](PaperThemeEntry.ja.md) | `PaperThemes.md` | 4. 論文テーマ案 |
 | [RerunEntry.ja.md](RerunEntry.ja.md) | `PendingReruns.md` | 共有コードの修正時 |
 
-## 単独の文書（新しいファイルを作る）
+## 3. 文書のテンプレート（新しいファイルを作る）
 
 | テンプレート | 置き場所 | 段階 |
 | --- | --- | --- |

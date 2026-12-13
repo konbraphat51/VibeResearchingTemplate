@@ -2,13 +2,34 @@
 
 Japanese version: [README.ja.md](README.ja.md)
 
-Templates for the documents written at each research stage. Every template exists in English (`X.md`, primary) and Japanese (`X.ja.md`, secondary). Use the language the project's research notes are written in (chosen at `/research-init`). The overall workflow is in [CLAUDE.md](../CLAUDE.md) §1–2.
+Every template for the documents of a research project. Each exists in English (`X.md`, primary) and Japanese (`X.ja.md`, secondary). Use the language the project's research notes are written in (chosen at `/research-init`). The overall workflow is in [CLAUDE.md](../CLAUDE.md) §1–2.
 
-## Skeletons of the research notes
+There are three kinds of templates:
 
-[ResearchNotes/](ResearchNotes/README.md) holds the skeleton of the whole `ResearchNotes/` folder. `/research-init` copies the chosen language's set to `ResearchNotes/` and deletes `Templates/ResearchNotes/`. Links to these templates inside the skeletons are written relative to the skeleton's location; the copy shortens them by one level.
+| Kind | Where | What it is | Used |
+| --- | --- | --- | --- |
+| Skeletons | [ResearchNotes/](ResearchNotes/README.md) | The empty central documents and folder READMEs that make up `ResearchNotes/` | Once, at `/research-init`; the folder is then deleted |
+| Entry templates | `Templates/*Entry.md` | The format of one entry (an RQ, a decision, a work…) appended to a central document | Every time an entry is added |
+| Document templates | `Templates/DomainNote.md`, `Paper/`, `AgentRequest.md`, `Handoff.md` | The format of a document that is a file of its own | Every time such a file is created |
 
-## Entries of the central documents (appended to one document in `ResearchNotes/`)
+## 1. Skeletons of `ResearchNotes/` (`Templates/ResearchNotes/`)
+
+`/research-init` copies the chosen language's set to `ResearchNotes/` (`X.ja.md` becomes `X.md` for Japanese) and deletes `Templates/ResearchNotes/`. Links to the entry templates inside the skeletons are written relative to the skeleton's location; the copy shortens them by one level.
+
+| Skeleton | Becomes | Holds | Entry template |
+| --- | --- | --- | --- |
+| [ResearchNotes/README.md](ResearchNotes/README.md) | `ResearchNotes/README.md` | Guide to the folder: central documents and sub-folders | – |
+| [ResearchNotes/ResearchOverview.md](ResearchNotes/ResearchOverview.md) | `ResearchNotes/ResearchOverview.md` | Interest, scope, data, decision log, current state, open work (read first) | [DecisionEntry](DecisionEntry.md) |
+| [ResearchNotes/ResearchQuestions.md](ResearchNotes/ResearchQuestions.md) | `ResearchNotes/ResearchQuestions.md` | Index of every RQ (one row each), batches, findings across RQs | [RqEntry](RqEntry.md) |
+| [ResearchNotes/PaperThemes.md](ResearchNotes/PaperThemes.md) | `ResearchNotes/PaperThemes.md` | Every paper theme with value, novelty and distance to submission | [PaperThemeEntry](PaperThemeEntry.md) |
+| [ResearchNotes/Literature.md](ResearchNotes/Literature.md) | `ResearchNotes/Literature.md` | Verified works and the hand-fetch list | [LiteratureEntry](LiteratureEntry.md) |
+| [ResearchNotes/DataSources.md](ResearchNotes/DataSources.md) | `ResearchNotes/DataSources.md` | Data sources, access, limits, terms of use | [DataSourceEntry](DataSourceEntry.md) |
+| [ResearchNotes/PendingReruns.md](ResearchNotes/PendingReruns.md) | `ResearchNotes/PendingReruns.md` | Shared-code fixes whose RQs are not re-run yet | [RerunEntry](RerunEntry.md) |
+| [ResearchNotes/Rqs/README.md](ResearchNotes/Rqs/README.md) | `ResearchNotes/Rqs/README.md` | Guide to the RQ part files (`Rq001to010.md`, …; the first is created with the first RQ) | [RqEntry](RqEntry.md) |
+| [ResearchNotes/Background/README.md](ResearchNotes/Background/README.md) | `ResearchNotes/Background/README.md` | Guide to the domain notes, one file per topic | [DomainNote](DomainNote.md) |
+| [ResearchNotes/Papers/README.md](ResearchNotes/Papers/README.md) | `ResearchNotes/Papers/README.md` | Guide to the paper packages, one folder per theme | [Paper/](Paper/README.md) |
+
+## 2. Entry templates (appended to one document in `ResearchNotes/`)
 
 | Template | Appended to | Stage |
 | --- | --- | --- |
@@ -19,7 +40,7 @@ Templates for the documents written at each research stage. Every template exist
 | [PaperThemeEntry.md](PaperThemeEntry.md) | `PaperThemes.md` | 4. Paper themes |
 | [RerunEntry.md](RerunEntry.md) | `PendingReruns.md` | after shared-code fixes |
 
-## Standalone documents (a new file)
+## 3. Document templates (a new file)
 
 | Template | Location | Stage |
 | --- | --- | --- |
