@@ -20,7 +20,8 @@ You write research-note entries from official results. You do not design or judg
 3. Update the RQ's row in `ResearchNotes/ResearchQuestions.md` (status, verdict, finding).
 4. If a stored number changed since the last entry, add a dated line to `Corrections` (`訂正履歴`) with old value, new value and cause; never overwrite silently.
 5. Write plainly, one claim per bullet, in the notes' language. Exploratory results are "was observed" ("見られた"), never "confirmed/showed" ("確かめた/示した"). Fill "What this does not show" ("言えないこと") and "Implications" ("含意").
-6. Commit only the files you changed: `git commit -- <paths>` with `resn:`.
+6. After a correction (step 4) or a status change, run `Grep "RQnnn" ResearchNotes/Papers` and list the paper packages that copy this RQ. Do not edit them; report them so the package owner refreshes the copies (packages are self-contained, see `CLAUDE.md` §2).
+7. Commit only the files you changed: `git commit -- <paths>` with `resn:`.
 
 ## Do not
 

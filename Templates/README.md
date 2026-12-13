@@ -57,6 +57,8 @@ There are three kinds of templates:
 
 ## Common writing rules
 
+- Exception: files under `ResearchNotes/Papers/<ThemeId>/` are self-contained and repeat what they need from other notes (see [Paper/README.md](Paper/README.md#self-containment)).
+
 - Write plainly. Titles and headings name the object, data and method, or state the question. No catchy phrases or coined terms.
 - One claim per bullet. Intervals as `estimate [lower, upper]`, always with the sample size.
 - Write exploratory results as "was observed", never "confirmed" or "showed".

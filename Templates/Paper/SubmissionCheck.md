@@ -2,7 +2,7 @@
 
 Japanese version: [SubmissionCheck.ja.md](SubmissionCheck.ja.md)
 
-Create as `ResearchNotes/Papers/<ThemeId>/SubmissionCheck.md`. Before submission, check every number and claim the paper draft rests on. List the items that block submission first and the items that are ready after them.
+Create as `ResearchNotes/Papers/<ThemeId>/SubmissionCheck.md`. Before submission, check every number and claim the paper draft rests on. List the items that block submission first and the items that are ready after them. Audit against primary sources (official results, code, registries, full texts), never against the notes; a copied block in the package is a claim to verify, not evidence.
 
 ## Format
 
@@ -18,6 +18,11 @@ Create as `ResearchNotes/Papers/<ThemeId>/SubmissionCheck.md`. Before submission
 
 ## Results of the audit
 
+### 0. Self-containment
+
+- For each file of the package, read it with only this folder: places that need another note to be understood ("see …", a bare ID or key, a link outside the folder with no copied content).
+- Copies that disagree with their source pointer or with the official result (file, block, difference).
+
 ### 1. Numbers
 
 | Place in the text | Number | Source (RQ / notebook cell) | Matches the official result | Not stale (`results stale`) |
@@ -25,7 +30,7 @@ Create as `ResearchNotes/Papers/<ThemeId>/SubmissionCheck.md`. Before submission
 
 ### 2. Review
 
-- Whether every RQ used is `reviewed`. RQs not yet reviewed.
+- Whether every RQ used is `reviewed`, and whether the package states reviewer, date and commit of each review. RQs not yet reviewed.
 - RQs affected by open items in `PendingReruns.md`.
 
 ### 3. Samples
@@ -42,7 +47,7 @@ Create as `ResearchNotes/Papers/<ThemeId>/SubmissionCheck.md`. Before submission
 
 ### 6. Citations
 
-- Whether every cited work is `verified: yes` in `Literature.md`. Whether the works a claim rests on were read in full text.
+- Whether every cited work has its full citation, DOI/URL and verification route in `RelatedLiterature.md`, and was re-checked against the registry or the full text (route, date). Whether the works a claim rests on were read in full text.
 - Whether the text says anything the sources do not say.
 
 ### 7. Wording

@@ -2,7 +2,7 @@
 
 Japanese version: [PaperFlow.ja.md](PaperFlow.ja.md)
 
-Create as `ResearchNotes/Papers/<ThemeId>/PaperFlow.md`. Material from which the user writes the text. Following the paper's sections, list in detail what each paragraph says, including figures and tables. It need not be in the style of the final text, but the link between each claim and its evidence must be clear.
+Create as `ResearchNotes/Papers/<ThemeId>/PaperFlow.md`. Material from which the user writes the text. Following the paper's sections, list in detail what each paragraph says, including figures and tables. It need not be in the style of the final text, but the link between each claim and its evidence must be clear. It must be understandable alone (see "Self-containment" in [README.md](README.md)): state data, variables, definitions and numbers here, and cite works only by keys defined in [RelatedLiterature.md](RelatedLiterature.md) of this folder.
 
 ## Format
 
@@ -62,4 +62,5 @@ Create as `ResearchNotes/Papers/<ThemeId>/PaperFlow.md`. Material from which the
 ## Rules
 
 - Write in plain words. Do not use coined terms as the paper's terms; use the field's established names.
+- Do not write "see RQ…" or "as in the other notes"; write the content. Copy the word lists, codes and thresholds the Method needs.
 - Do not tell the history of the research ("first we tried …"); write as papers do, as if it had been known from the start.
