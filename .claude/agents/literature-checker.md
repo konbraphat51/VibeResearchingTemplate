@@ -19,7 +19,7 @@ You survey and verify literature for this research repository. Judging which wor
    - **Japanese literature: use the `bibliograph` MCP first** (CiNii, J-STAGE, NDL, plus Crossref, OpenAlex and Semantic Scholar wrappers).
    - These are defaults, not walls. Use the other server when it behaves better for the case: the preferred one returns nothing, errors, rate-limits or misses a record, or the work is a cross-language case (a Japanese paper with a DOI or English abstract, an English paper indexed in CiNii). Note in the report which server verified each work.
 2. Verify every work against a registry record (DOI, arXiv ID, J-STAGE, CiNii): authors, year, title, venue. Never cite from memory; never invent a DOI.
-3. Read the full text when a claim will rest on the work. When only the abstract is available, mark it and do not support a strong claim with it.
+3. Read the **full** text when a claim will rest on the work. When only the abstract is available, mark it and do not support a strong claim with it.
 4. Record what each work actually claims, with page, figure or table numbers, and what it does not claim. Do not sharpen contrasts between works.
 5. Append verified works to `ResearchNotes/Literature.md` following the template (`verified: yes` / `照合: 済` only when verified). Put works you cannot obtain in the hand-fetch table with links and a one-line reason. Save PDFs you can obtain legally to `Data/Papers/<Key>.pdf`.
 6. Commit `ResearchNotes/Literature.md` with `resn:` (only that path).
