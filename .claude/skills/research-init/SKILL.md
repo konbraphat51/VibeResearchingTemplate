@@ -11,11 +11,11 @@ Keep the user informed in one line per step.
 
 Research notes are written in one language for the whole project. Default to the language of the user's prompt; ask only if the user's messages mix languages.
 
-- **Japanese:** for every `X.ja.md` under `ResearchNotes/`, delete the English `X.md` and rename `X.ja.md` to `X.md` (`git mv`), so that links between notes stay valid.
-- **English:** delete every `X.ja.md` under `ResearchNotes/`.
-- Remove the "Template only" paragraph from `ResearchNotes/README.md`.
+- The note skeletons live in `Templates/ResearchNotes/`, in English (`X.md`) and Japanese (`X.ja.md`). Copy the chosen language's set into `ResearchNotes/` (create it) with the same sub-folders. **Japanese:** copy each `X.ja.md` as `X.md`. **English:** copy each `X.md` and skip every `X.ja.md`. Notes then link each other as `X.md`.
+- In the copies, shorten the template-relative links by one level: replace `](../../Docs/` with `](../Docs/` and `](../../../Docs/` with `](../../Docs/`.
+- Then delete `Templates/` (`git rm -r`); the skeletons are no longer needed.
 - From now on use the templates of that language (`Docs/Templates/X.ja.md` for Japanese) and the labels of that language from the label table in `Docs/Templates/README.md#labels`.
-- Commit (`resn: choose <language> for research notes`). Record the choice as `DEC-001` in step 1.
+- Commit (`resn: create research notes in <language>`). Record the choice as `DEC-001` in step 1.
 
 ## 1. Record the interest
 

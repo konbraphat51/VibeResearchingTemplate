@@ -2,7 +2,7 @@
 
 A register of shared-code fixes whose dependent RQs have not yet been re-run into the official results. Re-running everything after each fix takes too long, so reruns are batched.
 
-Format and severity: [Docs/Templates/RerunEntry.md](../Docs/Templates/RerunEntry.md).
+Format and severity: [Docs/Templates/RerunEntry.md](../../Docs/Templates/RerunEntry.md).
 
 ## Policy
 

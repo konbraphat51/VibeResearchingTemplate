@@ -38,7 +38,7 @@ The interest, scope, data, decisions and current state of this research in one p
 
 ## Decisions
 
-Format: [Docs/Templates/DecisionEntry.md](../Docs/Templates/DecisionEntry.md).
+Format: [Docs/Templates/DecisionEntry.md](../../Docs/Templates/DecisionEntry.md).
 
 | ID | Date | Decision | Reason | Decided by | Affects | Replaces |
 | --- | --- | --- | --- | --- | --- | --- |

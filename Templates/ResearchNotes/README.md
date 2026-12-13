@@ -1,8 +1,6 @@
 # Research notes
 
-The folder for research records. The main records are not split by date; update the central documents below. Formats are in [Docs/Templates/](../Docs/Templates/README.md).
-
-> **Template only.** Every skeleton here exists in English (`X.md`) and Japanese (`X.ja.md`). Notes are written in one language: `/research-init` keeps the chosen one (renaming `X.ja.md` to `X.md` if Japanese is chosen), deletes the other and removes this paragraph.
+The folder for research records. The main records are not split by date; update the central documents below. Formats are in [Docs/Templates/](../../Docs/Templates/README.md).
 
 ## Central documents
 

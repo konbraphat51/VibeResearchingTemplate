@@ -2,7 +2,7 @@
 
 複数の RQ の分析結果を統合して作る論文テーマ案を 1 か所で管理する。テーマは、どの RQ も単独では答えられない論文の水準の問いと、各 RQ がそれに答える筋からなる。1 つの RQ だけに拠るものは「知見の一覧」に置き、テーマにしない。すぐ投稿できるものに限らず、分析を重ねて育てる方向性も含める。テーマを足すたびに、既存のテーマも見直して判定を更新する。
 
-書式は [Docs/Templates/PaperThemeEntry.ja.md](../Docs/Templates/PaperThemeEntry.ja.md)。価値（★）・新規性・投稿までの距離は別の列にし、混ぜた順位を付けない。
+書式は [Docs/Templates/PaperThemeEntry.ja.md](../../Docs/Templates/PaperThemeEntry.ja.md)。価値（★）・新規性・投稿までの距離は別の列にし、混ぜた順位を付けない。
 
 ## 知見の一覧（テーマの材料）
 

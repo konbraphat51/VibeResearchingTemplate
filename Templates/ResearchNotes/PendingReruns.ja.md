@@ -2,7 +2,7 @@
 
 共有コードを直したあと、依存する RQ がまだ公式の結果に再実行されていない修正の台帳。修正のたびに全部を再実行すると時間がかかるため、再実行はまとめて行う。
 
-書式と深刻度は [Docs/Templates/RerunEntry.ja.md](../Docs/Templates/RerunEntry.ja.md)。
+書式と深刻度は [Docs/Templates/RerunEntry.ja.md](../../Docs/Templates/RerunEntry.ja.md)。
 
 ## 方針
 

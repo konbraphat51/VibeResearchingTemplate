@@ -2,7 +2,7 @@
 
 The paper themes built by synthesizing the analysis results of several RQs, in one place. A theme consists of a paper-level question that no single RQ answers and a storyline in which each RQ answers it. Anything resting on one RQ only goes in "Findings", not as a theme. Themes are not limited to ones ready to submit; they include directions to grow through further analysis. Each time a theme is added, review the existing themes too and update their verdicts.
 
-Format: [Docs/Templates/PaperThemeEntry.md](../Docs/Templates/PaperThemeEntry.md). Value (★), novelty and distance to submission are separate columns; never rank by a mix of them.
+Format: [Docs/Templates/PaperThemeEntry.md](../../Docs/Templates/PaperThemeEntry.md). Value (★), novelty and distance to submission are separate columns; never rank by a mix of them.
 
 ## Findings (material for themes)
 
