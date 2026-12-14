@@ -16,16 +16,16 @@ Claude does almost all of the research work: collecting data, writing analysis c
 
 The work moves through these stages. Stages 3 to 5 repeat many times.
 
-| Stage | What | Skill | Output |
-| --- | --- | --- | --- |
-| 1. Setup | Turn the user's interest into a project; survey data sources; build collectors | `/research-init` | `ResearchOverview.md`, `DataSources.md` |
-| 2. Background | Learn the domain: rules/specs, community lore, prior work | (direct) | `ResearchNotes/Background/<Topic>.md` ([DomainNote](Templates/DomainNote.md)), `Literature.md` |
-| 3. Free exploration | Propose RQs around the user's axis and analyse many of them | `/rq-cycle` | `ResearchQuestions.md`, `Rqs/Rq001to010.md`, … |
-| 4. Paper themes | Synthesize several RQ results into paper-level questions (a storyline in which each RQ plays a role; a single RQ is a finding, not a theme); check novelty against literature; rate value and distance to submission | `/paper-themes` | `PaperThemes.md` |
-| 5. Deepening | Plan and run the analyses a chosen theme needs; answer external reviews | `/rq-cycle` (with a theme) | same central documents |
-| 6. Paper package | Literature, paper flow, reproducible notebook for one theme | `/paper-package` | `ResearchNotes/Papers/<ThemeId>/` |
-| 7. Confirmation | Fix hypotheses and tests before new data is read | `/confirmatory-plan` | `Papers/<ThemeId>/ConfirmatoryPlan.md` |
-| 8. Writing | The user writes the paper; Claude supplies figures, numbers and draft material | `/submission-check` | `Papers/<ThemeId>/SubmissionCheck.md` |
+| Stage               | What                                                                                                                                                                                                                 | Skill                      | Output                                                                                         |
+| ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------- | ---------------------------------------------------------------------------------------------- |
+| 1. Setup            | Turn the user's interest into a project; survey data sources; build collectors                                                                                                                                       | `/research-init`           | `ResearchOverview.md`, `DataSources.md`                                                        |
+| 2. Background       | Learn the domain: rules/specs, community lore, prior work                                                                                                                                                            | (direct)                   | `ResearchNotes/Background/<Topic>.md` ([DomainNote](Templates/DomainNote.md)), `Literature.md` |
+| 3. Free exploration | Propose RQs around the user's axis and analyse many of them                                                                                                                                                          | `/rq-cycle`                | `ResearchQuestions.md`, `Rqs/Rq001to010.md`, …                                                 |
+| 4. Paper themes     | Synthesize several RQ results into paper-level questions (a storyline in which each RQ plays a role; a single RQ is a finding, not a theme); check novelty against literature; rate value and distance to submission | `/paper-themes`            | `PaperThemes.md`                                                                               |
+| 5. Deepening        | Plan and run the analyses a chosen theme needs; answer external reviews                                                                                                                                              | `/rq-cycle` (with a theme) | same central documents                                                                         |
+| 6. Paper package    | Literature, paper flow, reproducible notebook for one theme                                                                                                                                                          | `/paper-package`           | `ResearchNotes/Papers/<ThemeId>/`                                                              |
+| 7. Confirmation     | Fix hypotheses and tests before new data is read                                                                                                                                                                     | `/confirmatory-plan`       | `Papers/<ThemeId>/ConfirmatoryPlan.md`                                                         |
+| 8. Writing          | The user writes the paper; Claude supplies figures, numbers and draft material                                                                                                                                       | `/submission-check`        | `Papers/<ThemeId>/SubmissionCheck.md`                                                          |
 
 Other skills: `/literature-survey` (survey and verify literature for any topic, RQ or theme; records in `Literature.md`), `/new-rq` (scaffold one analysis module), `/handoff` (hand work to another session or agent).
 
@@ -33,15 +33,15 @@ Other skills: `/literature-survey` (survey and verify literature for any topic, 
 
 The main research records are **one document each**, updated in place. Do not split them by date and do not create dated copies.
 
-| Document | Holds | Entry template |
-| --- | --- | --- |
-| `ResearchNotes/ResearchOverview.md` | interest, scope, data, decision log, current state, open work | [DecisionEntry](Templates/DecisionEntry.md) |
-| `ResearchNotes/ResearchQuestions.md` | index of every RQ (one row each), batches, findings across RQs | [RqEntry](Templates/RqEntry.md) |
-| `ResearchNotes/Rqs/Rq001to010.md`, … | one section per RQ holding question, value, method, results, interpretation and implications; **ten RQs per file** | [RqEntry](Templates/RqEntry.md) |
-| `ResearchNotes/PaperThemes.md` | every paper theme with value, novelty and distance to submission | [PaperThemeEntry](Templates/PaperThemeEntry.md) |
-| `ResearchNotes/Literature.md` | every verified work and the works the user must fetch by hand | [LiteratureEntry](Templates/LiteratureEntry.md) |
-| `ResearchNotes/DataSources.md` | data sources, access, limits, terms of use | [DataSourceEntry](Templates/DataSourceEntry.md) |
-| `ResearchNotes/PendingReruns.md` | shared-code fixes whose dependent RQs are not yet re-run | [RerunEntry](Templates/RerunEntry.md) |
+| Document                             | Holds                                                                                                              | Entry template                                  |
+| ------------------------------------ | ------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------- |
+| `ResearchNotes/ResearchOverview.md`  | interest, scope, data, decision log, current state, open work                                                      | [DecisionEntry](Templates/DecisionEntry.md)     |
+| `ResearchNotes/ResearchQuestions.md` | index of every RQ (one row each), batches, findings across RQs                                                     | [RqEntry](Templates/RqEntry.md)                 |
+| `ResearchNotes/Rqs/Rq001to010.md`, … | one section per RQ holding question, value, method, results, interpretation and implications; **ten RQs per file** | [RqEntry](Templates/RqEntry.md)                 |
+| `ResearchNotes/PaperThemes.md`       | every paper theme with value, novelty and distance to submission                                                   | [PaperThemeEntry](Templates/PaperThemeEntry.md) |
+| `ResearchNotes/Literature.md`        | every verified work and the works the user must fetch by hand                                                      | [LiteratureEntry](Templates/LiteratureEntry.md) |
+| `ResearchNotes/DataSources.md`       | data sources, access, limits, terms of use                                                                         | [DataSourceEntry](Templates/DataSourceEntry.md) |
+| `ResearchNotes/PendingReruns.md`     | shared-code fixes whose dependent RQs are not yet re-run                                                           | [RerunEntry](Templates/RerunEntry.md)           |
 
 Rules:
 
@@ -97,3 +97,7 @@ Rules:
 ## 8. Checks
 
 `uv run black --check . && uv run ruff check . && uv run mypy && uv run pytest -q`
+
+## Claude Notes
+
+=Claude can freely edit below this line. Use this area to share project knowledge throught different chat sessions. Capture conventions, structure, commands, and gotchas so that agents joining later stay consistent with existing decisions. To memorize local-or-user-specific memory, write in `CLAUDE.local.md` file and gitignore it.=

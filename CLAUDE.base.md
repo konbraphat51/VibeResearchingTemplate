@@ -142,7 +142,3 @@ export default {
 #### For Rust
 
 - File Name: snake_case
-
-## Claude Notes
-
-=Claude can freely edit below this line. Use this area to share project knowledge throught different chat sessions. Capture conventions, structure, commands, and gotchas so that agents joining later stay consistent with existing decisions.=
