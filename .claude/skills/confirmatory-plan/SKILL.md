@@ -15,6 +15,7 @@ Arguments: the theme ID.
 ## 2. Write the plan
 
 - Create or update `ResearchNotes/Papers/<ThemeId>/ConfirmatoryPlan.md` from `Templates/Paper/ConfirmatoryPlan.md`. Use the templates and labels of the notes' language (`CLAUDE.md` §2).
+- The plan must be auditable alone (`Templates/Paper/README.md`, "Self-containment"). Copy into it, instead of pointing to `Rqs/`, `Literature.md` or `ResearchOverview.md`: each exploratory result a hypothesis rests on (question, data, unit, n, estimate [interval], review status), the definitions it uses (word lists, codes, thresholds in full or file path with commit), the data-separation decision and its reason, and full citations of works the plan cites. Keep source pointers for tracing only.
 - For every hypothesis: which competing explanations it supports or does not; remove hypotheses that give the same conclusion whatever the result.
 - Check every comparison for results decided by definitions alone (`Docs/AnalysisGotchas.md` item 11); move such comparisons to description and say why.
 - Power: estimate from the exploratory effect and its standard error, clustered by the unit that carries precision (videos, games, players), for the effect and half of it. Derive the run condition from it and estimate when it will be met.
