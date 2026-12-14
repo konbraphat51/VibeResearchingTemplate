@@ -41,7 +41,7 @@
 | [RefereeReview.md](RefereeReview.md) | 査読者の立場からの精査と対応 | |
 | [ConfirmatoryPlan.md](ConfirmatoryPlan.md) | 確証の計画（確証を行う場合） | |
 | [SubmissionCheck.md](SubmissionCheck.md) | 投稿前の監査 | |
-| `Figures/` | 論文用の図（再現ノートブックが出力） | |
+| `Figures/` | 論文用の図のファイル（再現ノートブックが出力。`PaperFlow.md` に埋め込む） | |
 
 ## 使う分析
 
