@@ -27,6 +27,7 @@ Rules for creating `ResearchNotes/Papers/<ThemeId>/AnalysisNotebook.ipynb`. A re
 - Print word lists, codes, thresholds and exclusion rules in cells; do not point to other notes for them.
 - Every section has a Markdown "Purpose" and "Interpretation". No code-only sections.
 - Every number in the paper comes from this notebook's output. Check that it matches the numbers in `PaperFlow.md`.
-- Save figures in `Figures/` and state axes, units, n and the meaning of error bars inside the figure or right below it.
+- Make every figure and table planned in the "Figure and table plan" of `PaperFlow.md` (same numbers). Save figures as `Figures/Fig<NN>_<Name>.png` (the number of the plan) and print tables in Markdown so they can be copied into `PaperFlow.md` without retyping. If a plan item turns out not to be feasible or a new one is needed, say so and update the plan.
+- State axes, units, n and the meaning of error bars inside the figure or right below it, and give the file name and cell id in the Summary table.
 - Do not output user names or anything that identifies an individual.
 - Commit the notebook executed and saved (with outputs).

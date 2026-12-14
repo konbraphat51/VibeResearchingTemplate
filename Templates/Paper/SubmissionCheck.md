@@ -28,6 +28,11 @@ Create as `ResearchNotes/Papers/<ThemeId>/SubmissionCheck.md`. Before submission
 | Place in the text | Number | Source (RQ / notebook cell) | Matches the official result | Not stale (`results stale`) |
 | --- | --- | --- | --- | --- |
 
+Figures and tables:
+
+| No. | Embedded file or table in `PaperFlow.md` | Same as the notebook's current output | Caption states axes, units, n, error bars | Cited in the text |
+| --- | --- | --- | --- | --- |
+
 ### 2. Review
 
 - Whether every RQ used is `reviewed`, and whether the package states reviewer, date and commit of each review. RQs not yet reviewed.

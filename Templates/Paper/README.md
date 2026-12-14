@@ -41,7 +41,7 @@ Every file in a package folder must be auditable by someone who has only this fo
 | [RefereeReview.md](RefereeReview.md) | scrutiny from a reviewer's standpoint and responses | |
 | [ConfirmatoryPlan.md](ConfirmatoryPlan.md) | confirmatory plan (if confirmation is done) | |
 | [SubmissionCheck.md](SubmissionCheck.md) | pre-submission audit | |
-| `Figures/` | figures for the paper (output by the notebook) | |
+| `Figures/` | figure files for the paper (output by the notebook; embedded in `PaperFlow.md`) | |
 
 ## Analyses used
 

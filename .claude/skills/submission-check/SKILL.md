@@ -11,7 +11,7 @@ Audit against primary sources (official results, code, registries, full texts), 
 
 0. **Self-containment.** Read each file of the package using only that folder. List every place that needs another note to be understood ("see ...", a bare key or ID, a link outside the folder with no copied content), and every copy that disagrees with its source pointer or with the official result. These are blockers.
 
-1. **Numbers.** List every number in `PaperFlow.md` and, if given, the manuscript. Check each against `uv run research results show RQnnn` or the notebook output. Run `uv run research results stale`.
+1. **Numbers, figures and tables.** For each figure and table in `PaperFlow.md`, check the embedded file or table equals the notebook's current output, the caption has axes, units, n and error bars, and the text cites it. List every number in `PaperFlow.md` and, if given, the manuscript. Check each against `uv run research results show RQnnn` or the notebook output. Run `uv run research results stale`.
 2. **Review.** Every RQ used must be `reviewed` (`レビュー済`) in its section under `Rqs/` and in `ResearchQuestions.md`; the package must also state reviewer, date and commit of each review itself. Run `rq-reviewer` on any that is not. List open `PendingReruns.md` entries affecting them.
 3. **Samples.** Per RQ: units, exclusions, n. Flag claims resting on fewer than about 100 units of the precision-carrying kind.
 4. **Multiplicity.** State the paper's family of tests and apply Holm (or the plan's correction); list the claims that survive.
