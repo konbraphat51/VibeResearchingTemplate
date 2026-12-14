@@ -25,7 +25,7 @@ The work moves through these stages. Stages 3 to 5 repeat many times.
 | 7. Confirmation | Fix hypotheses and tests before new data is read | `/confirmatory-plan` | `Papers/<ThemeId>/ConfirmatoryPlan.md` |
 | 8. Writing | The user writes the paper; Claude supplies figures, numbers and draft material | `/submission-check` | `Papers/<ThemeId>/SubmissionCheck.md` |
 
-Other skills: `/new-rq` (scaffold one analysis module), `/handoff` (hand work to another session or agent).
+Other skills: `/literature-survey` (survey and verify literature for any topic, RQ or theme; records in `Literature.md`), `/new-rq` (scaffold one analysis module), `/handoff` (hand work to another session or agent).
 
 ## 2. Central documents (single source of truth)
 

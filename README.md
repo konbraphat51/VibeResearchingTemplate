@@ -54,7 +54,7 @@ Open Claude Code; the session-start hook prints the git state and the current re
 | `uv run research results stale` | List analyses whose result is missing or older than their code |
 | `uv run black --check . && uv run ruff check . && uv run mypy && uv run pytest -q` | All checks |
 
-Claude Code skills: `/research-init`, `/rq-cycle`, `/new-rq`, `/paper-themes`, `/paper-package`, `/confirmatory-plan`, `/submission-check`, `/handoff`.
+Claude Code skills: `/research-init`, `/rq-cycle`, `/new-rq`, `/literature-survey`, `/paper-themes`, `/paper-package`, `/confirmatory-plan`, `/submission-check`, `/handoff`.
 
 ## Layout
 
