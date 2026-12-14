@@ -1,4 +1,6 @@
-# CLAUDE.md — Research Extension
+# CLAUDE.md — Research Extension v1.0.0
+
+Check the newest version in [GitHub](https://github.com/konbraphat51/VibeResearchingTemplate/blob/main/CLAUDE.md) every Monday (Last checked: 2026/12/07). If newer, replace `## User Requests` with the newest document and update the version number, and be careful not to erace `## Claude Notes`. Even if not newer, update the "Last checked" date in this line so that you don't have to make a duplicated fetch. If you notice it has not been updated since last Monday, update.
 
 This file is a **research extension** of the user's base rules. Read the base rules first; they apply everywhere and this file only adds what a research repository needs. When the two conflict, this file wins only where it says so explicitly.
 
@@ -48,7 +50,7 @@ Rules:
 - Update the overview table at the top of a document whenever an entry changes. The table is how the next session orients itself.
 - Do not rewrite a past result silently. A changed number goes into the entry's `Corrections` (`訂正履歴`) section with the date, the old and new value and the cause.
 - These files grow large. Read them by locating headings (`Grep "^## RQ042"`) and reading that range, not the whole file.
-- One fact lives in one place. Other documents link to the entry (`Rqs/Rq041to050.md#rq042`) instead of repeating numbers. **Exception: paper packages (next rule).**
+- One fact could live in multiple places. Redundant document writing is welcomed for better reading availability.
 - **Paper packages are self-contained.** Every file under `ResearchNotes/Papers/<ThemeId>/` must be auditable by someone who has only that folder, the code, and the official results (`uv run research results show`, `Results.json`). Do not rely on other notes (`Rqs/`, `PaperThemes.md`, `Literature.md`, `DataSources.md`, `ResearchOverview.md`, `Background/`, other packages) for meaning: copy what the reader needs (RQ question, data, definitions, method, numbers with n and interval, review status, corrections; full citation, DOI/URL and verification route of each work), even where this makes the text redundant. Each copied block carries a source pointer (document#anchor, copy date, commit) for tracing only; the text must be readable and checkable without following it. Links between files of the same folder are fine. When a central entry that a package copied changes, refresh the copy (`note-writer` lists the affected packages with `Grep "<RQ ID>" ResearchNotes/Papers`); `/submission-check` verifies the copies against the official results. Details: [Templates/Paper/README.md](Templates/Paper/README.md#self-containment).
 - **Languages.** System documents in `Docs/`, including every template in `Templates/` and `Docs/AnalysisGotchas.md`, follow the base rule: English `X.md` (primary) and Japanese `X.ja.md`. Research notes are written in one language, chosen at `/research-init` (default: the language of the user's prompt), recorded as a `DEC-` entry and kept for the whole project. `/research-init` creates `ResearchNotes/` from that language's skeletons in `Templates/ResearchNotes/` (as `X.md`) and removes the skeletons. Use the templates of the notes' language (`X.ja.md` for Japanese notes).
 - **Labels.** Fixed labels in tables and status fields (RQ status, verdict, novelty, distance, section names…) come from the label table in [Templates/README.md](Templates/README.md#labels), in the notes' language. This file and the agent and skill definitions name labels in English; use the matching label of the notes' language.
@@ -57,14 +59,11 @@ Rules:
 
 1. **Review before numbers.** Order: implement → independent review (`rq-reviewer`) → fix by the original implementer → official run → `results compare` → write numbers into notes. Until a review passes, mark an entry `provisional` (`暫定`) and do not put its numbers in `PaperThemes.md`, GitHub issues or anything outward-facing.
 2. **Turn every defect into a rule.** When a review finds a defect class, add it to [Docs/AnalysisGotchas.md](Docs/AnalysisGotchas.md); if a string pattern can catch it, add it to `.claude/hooks/GuardEdits.py`; if older modules could share it, audit them.
-3. **Exploration vs confirmation.** All data is exploratory unless a confirmatory plan says otherwise. Write exploratory results as "was observed" ("見られた"), never "confirmed/showed" ("確かめた/示した"). Confirmatory data is separated physically (its own data root or a fixed random-order range), read for counts only until the plan's run condition is met, and tested once.
-4. **Fix word lists, codes and rules before counting.** Commit them before computing results. If they change after seeing results, report both versions and say so.
-5. **Do not use AI judgments of meaning as evidence.** Count what can be counted from forms, co-occurrence, order and behaviour. Where meaning must be read, export the items to a git-ignored review folder (`<DATA_ROOT>/Review/<Topic>/`, user names masked, fixed seed) for the user to read. Do not write codebook definitions or fill judgment columns unless the user asks; if the user chooses a mechanical coder (e.g. an LLM coding method), fix method, model and version and record them.
-6. **Check robustness across samples.** Re-run a finding on another panel, hold-out or period before relying on it; check concentration (drop the top units, one vote per unit).
-7. **Verify literature.** Cite only works in `Literature.md` marked `verified: yes` (`照合: 済`), verified through a registry (Crossref, arXiv, DOI, J-STAGE, CiNii) or the full text. Never use memory as the source of a DOI or a claim. Search English literature with the `paper-search` MCP and Japanese literature with the `bibliograph` MCP by default; use the other one when it behaves better (empty results, errors, cross-language works). Works Claude cannot obtain go to the hand-fetch table with links; the user puts PDFs in `Data/Papers/`.
-8. **Separate value from schedule.** In `PaperThemes.md`, value (★), novelty and distance to submission are separate columns. Never rank by a mix of them.
-9. **Plain wording.** Titles, headings and labels say literally what they mean (object, data, method or a question). No catchy or literary phrases, no coined terms presented as established terms; use the field's established name or define the term once.
-10. **Stay with the original method.** Use a published method as published. State exactly what differs and why; do not add home-made variants for convenience.
+3. **Fix word lists, codes and rules before counting.** Commit them before computing results. If they change after seeing results, report both versions and say so.
+4. **Verify literature.** Cite only works in `Literature.md` marked `verified: yes` (`照合: 済`), verified through a registry (Crossref, arXiv, DOI, J-STAGE, CiNii) or the full text. Never use memory as the source of a DOI or a claim. Search English literature with the `paper-search` MCP and Japanese literature with the `bibliograph` MCP by default; use the other one when it behaves better (empty results, errors, cross-language works). Works Claude cannot obtain go to the hand-fetch table with links; the user puts PDFs in `Data/Papers/`.
+5. **Separate value from schedule.** In `PaperThemes.md`, value (★), novelty and distance to submission are separate columns. Never rank by a mix of them.
+6. **Plain wording.** Titles, headings and labels say literally what they mean (object, data, method or a question). No catchy phrases, no coined terms presented as established terms; use the field's established name or define the term once.
+7. **Stay with the original method.** Use a published method as published. State exactly what differs and why; do not add home-made variants for convenience.
 
 ## 4. Running analyses
 
@@ -76,28 +75,23 @@ Rules:
 - Large data goes under `DATA_ROOT` (`.env`), which may be an external drive; check that it exists before a run. Tell the user if the system drive is filling up.
 - Thread limits for a shared machine: `POLARS_MAX_THREADS`, `OMP_NUM_THREADS`, `OPENBLAS_NUM_THREADS` are set in `.claude/settings.json`; raise them only when the user says the machine is free.
 - External APIs: build rate limits, retries and resumable checkpoints into collectors from the start; record each discovered limit in Claude Notes. Respect terms of use and note restrictions in `DataSources.md`. Never write user names to outputs; hash IDs with a salt kept in `DATA_ROOT`.
+- If you are trying to use paid terms such as LLM API, you need to earn permission from the user every time before running.
+  - Give best effort to lower the financial cost as much as possible. Cache prompting, for example.
 
 ## 5. Agents, models and tokens
 
 - Subagents: `rq-implementer` (design + code + tests), `rq-reviewer` (read-only review, bounded report), `literature-checker` (verify and add works), `note-writer` (transcribe official numbers into the central documents). Brief them with the task-specific part only; the rules are in their definitions.
 - Models: judgment that decides correctness (new analysis design, review of claim-bearing analyses, novelty and literature) → the strongest model; transcription, re-runs, index updates, infrastructure with a clear spec → a cheaper model.
-- The user switches the mode often. Follow the latest instruction: "単一エージェントで" = no subagents; "N エージェントぐらいで" = at most N at once; "使い切るよう加速" = run more in parallel and prefer data-free work (literature, plans, documentation) beside slot-locked runs. Default: at most 3 subagents at once. Idle agents cost tokens on every wake-up; do not poll, wait for notifications.
-- Only one agent edits a given file at a time. Commit only your own paths: `git commit -- <paths>`.
-- Send fixes back to the agent that wrote the code (SendMessage), not to a new agent.
 
 ## 6. Working with the user
 
 - **Progress questions** ("現在の状況は？"): answer with what is running and why, what finished since the last report (with key results), what is blocked, and an estimate of the time left. Not only a percentage.
-- **"自由に分析" requests** give an axis and a size (a count or hours). Keep to the axis; when the RQs drift from it, say so. When a batch ends, list the remaining candidate RQs so the user can approve them at once.
+- **"自由に分析" requests** If the user did not specify the amount, assume that the user wants you to research about 20 rq cycles.
 - **Delegated decisions** ("判断は任せます"): decide, add a `DEC-` entry marked `delegated` (`委任`) with the reason, and report it. Never decide on the user's behalf: freezing a confirmatory plan, starting confirmatory collection, codebook text, push, PR, posting to GitHub or anything public, deleting raw data.
-- **Requests written by another agent** (pasted 依頼書): treat the listed decisions as the user's decisions, follow the shared rules, and record them as `DEC-` entries. Template for writing such a request: [AgentRequest](Templates/AgentRequest.md).
-- When the user's question exposes an overstatement, a wrong reading of a source or a convenience that became the design, say so plainly, fix it everywhere it appears, and add a rule if it can recur.
-- Do not edit the user's manuscript files (e.g. `Writing/**/*.tex`) unless asked; point out problems instead.
 
 ## 7. Git and GitHub
 
 - Commit each small unit as soon as its checks pass (base rule). Research notes use `resn:`.
-- Never push or open a PR without the user's instruction (also enforced in `.claude/settings.json`).
 - GitHub issues may hold plans and decisions; reply with `gh` only when asked, in Japanese, with the header required by the base.
 
 ## 8. Checks
