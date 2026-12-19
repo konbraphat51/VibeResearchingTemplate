@@ -6,8 +6,9 @@ import path from "node:path";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 
 import { listDocuments } from "../Server/DocumentLister.ts";
-import { parseSearchTerms, searchDocuments } from "../Server/DocumentSearcher.ts";
+import { searchDocuments } from "../Server/DocumentSearcher.ts";
 import { resolveRepositoryPath } from "../Server/PathGuard.ts";
+import { parseSearchTerms } from "../Shared/SearchTerms.ts";
 
 describe("resolveRepositoryPath", () => {
   const root = path.resolve("/repo");

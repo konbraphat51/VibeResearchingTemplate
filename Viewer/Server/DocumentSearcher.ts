@@ -1,20 +1,9 @@
 /** Full-text, line-based search over the repository's Markdown documents. */
 import type { SearchHit, SearchResponse } from "../Shared/ApiTypes.ts";
+import { parseSearchTerms } from "../Shared/SearchTerms.ts";
 
 /** Reads the text of one repository-relative document. */
 export type DocumentReader = (relativePath: string) => Promise<string>;
-
-/** Splits a query into lower-case terms; quoted parts stay one term. */
-export function parseSearchTerms(query: string): string[] {
-  const terms: string[] = [];
-  for (const match of query.matchAll(/"([^"]+)"|(\S+)/g)) {
-    const term = (match[1] ?? match[2] ?? "").trim().toLowerCase();
-    if (term.length > 0) {
-      terms.push(term);
-    }
-  }
-  return terms;
-}
 
 /**
  * Finds lines that contain every term of the query, case-insensitively, in document order.
