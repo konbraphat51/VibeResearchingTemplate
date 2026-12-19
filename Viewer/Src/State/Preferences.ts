@@ -19,6 +19,8 @@ export interface Preferences {
   expandedFolders: string[];
   sidebarOpen: boolean;
   outlineOpen: boolean;
+  /** Group keys (English file path) of pinned documents, in pin order. */
+  pinnedDocuments: string[];
 }
 
 const STORAGE_KEY = "research-viewer:preferences";
@@ -30,6 +32,7 @@ const DEFAULTS: Preferences = {
   expandedFolders: ["Docs", "ResearchNotes"],
   sidebarOpen: true,
   outlineOpen: true,
+  pinnedDocuments: [],
 };
 
 function loadPreferences(): Preferences {

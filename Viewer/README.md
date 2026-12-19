@@ -12,6 +12,8 @@ A local web GUI for reading the Markdown documents of this repository: research 
 - **Links between documents** stay inside the viewer, including heading anchors (`Templates/README.md#labels`). Links to folders open their README; links to other files open the raw file in a new tab.
 - **Outline** of the headings, highlighting the section you are reading; long outlines (e.g. `Rqs/Rq001to010.md`) can be filtered.
 - **Full-text search** (`/` to focus): lines containing every word, grouped by document; a hit opens the document at that line with the words marked.
+- **RQ volume switching**: on a volume file such as `Rqs/Rq001to010.md`, the `←` / `→` keys open the previous / next volume (links also sit at the top of the document; the language being read is kept).
+- **Pins**: pin or unpin a document with the button in its header. Pinned documents are listed at the top of the sidebar and open with `Alt+1`–`Alt+9`.
 - **Live reload**: when Claude or you edit a file, the tree, the open document and search results update, keeping the scroll position.
 - Light/dark theme (or follow the system); interface in English or Japanese. Preferences are kept in the browser.
 

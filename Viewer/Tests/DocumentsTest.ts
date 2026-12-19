@@ -4,6 +4,7 @@ import { describe, expect, it } from "vitest";
 import type { DocumentEntry } from "../Shared/ApiTypes.ts";
 import { ancestorFolders, buildFileTree, filterGroups } from "../Src/Documents/FileTree.ts";
 import { groupDocuments, isBilingual, pickVariantPath } from "../Src/Documents/LanguageVariants.ts";
+import { findAdjacentVolumes, volumePath } from "../Src/Documents/RqVolumes.ts";
 import { resolveLink, resolveRelativePath } from "../Src/Markdown/LinkResolver.ts";
 
 function entry(path: string, modifiedAt = 1): DocumentEntry {
@@ -67,5 +68,33 @@ describe("resolveLink", () => {
     expect(resolveLink("README.md", "#self-containment")).toEqual({ kind: "anchor", anchor: "self-containment" });
     expect(resolveLink("CLAUDE.md", "Templates/README.md#labels")).toEqual({ kind: "repository", path: "Templates/README.md", anchor: "labels" });
     expect(resolveLink("Docs/A.md", "My%20Notes.md")).toEqual({ kind: "repository", path: "Docs/My Notes.md", anchor: "" });
+  });
+});
+
+describe("findAdjacentVolumes", () => {
+  const groups = groupDocuments([entry("ResearchNotes/Rqs/Rq011to020.md"), entry("ResearchNotes/Rqs/Rq001to010.md"), entry("ResearchNotes/Rqs/Rq001to010.ja.md"), entry("ResearchNotes/Rqs/Rq021to030.ja.md"), entry("ResearchNotes/Rqs/README.md")]);
+  const find = (key: string) => {
+    const found = groups.find((group) => group.key === key);
+    if (found === undefined) {
+      throw new Error(`missing group ${key}`);
+    }
+    return found;
+  };
+
+  it("orders volumes numerically and ignores other files", () => {
+    const middle = findAdjacentVolumes(groups, find("ResearchNotes/Rqs/Rq011to020.md"));
+    expect(middle?.previous?.title).toBe("Rq001to010");
+    expect(middle?.next?.title).toBe("Rq021to030");
+    expect(findAdjacentVolumes(groups, find("ResearchNotes/Rqs/Rq001to010.md"))?.previous).toBeNull();
+    expect(findAdjacentVolumes(groups, find("ResearchNotes/Rqs/README.md"))).toBeNull();
+  });
+
+  it("keeps the language of the document being read where possible", () => {
+    const next = findAdjacentVolumes(groups, find("ResearchNotes/Rqs/Rq011to020.md"))?.next;
+    if (next === null || next === undefined) {
+      throw new Error("no next volume");
+    }
+    expect(volumePath(next, "ResearchNotes/Rqs/Rq011to020.md", "en")).toBe("ResearchNotes/Rqs/Rq021to030.ja.md");
+    expect(volumePath(find("ResearchNotes/Rqs/Rq001to010.md"), "ResearchNotes/Rqs/Rq011to020.ja.md", "en")).toBe("ResearchNotes/Rqs/Rq001to010.ja.md");
   });
 });

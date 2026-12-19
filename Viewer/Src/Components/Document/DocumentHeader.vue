@@ -4,6 +4,9 @@
     <div class="header-tools">
       <VariantSwitch v-if="group && isBilingual(group)" :current="languageOfPath(path)" @select="(language) => emit('selectLanguage', language)" />
       <span v-if="modifiedAt" class="updated muted" :title="formatDateTime(modifiedAt, locale)">{{ t("document.updated", { time: formatRelativeTime(modifiedAt, locale) }) }}</span>
+      <button type="button" class="icon-button" :class="{ pressed: isPinned(path) }" :aria-pressed="isPinned(path)" :title="t('pins.toggle')" @click="togglePin(path)">
+        {{ isPinned(path) ? t("pins.pinned") : t("pins.pin") }}
+      </button>
       <button type="button" class="icon-button" :title="t('document.copyPath')" @click="copyPath">
         {{ copied ? t("document.copied") : t("document.copyPath") }}
       </button>
@@ -23,6 +26,7 @@ import { useI18n } from "vue-i18n";
 import { isBilingual, languageOfPath, type DocumentGroup, type DocumentLanguage } from "../../Documents/LanguageVariants.ts";
 import { formatDateTime, formatRelativeTime } from "../../Formatting/TimeFormat.ts";
 import { rawFileUrl } from "../../Markdown/LinkResolver.ts";
+import { isPinned, togglePin } from "../../State/Pins.ts";
 import { preferences } from "../../State/Preferences.ts";
 import PathBreadcrumbs from "./PathBreadcrumbs.vue";
 import VariantSwitch from "./VariantSwitch.vue";

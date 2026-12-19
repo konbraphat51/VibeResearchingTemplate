@@ -6,6 +6,7 @@
         <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M3 7h10v1.5H3zM8 1 4.5 4.5h7zm0 14 3.5-3.5h-7z" /></svg>
       </button>
     </div>
+    <PinnedDocuments />
     <div class="sidebar-count muted">{{ t("sidebar.documentCount", { count: tree.documentCount }) }}</div>
     <p v-if="indexState.error" class="sidebar-message error-text">{{ t("sidebar.loadError", { message: indexState.error }) }}</p>
     <div class="sidebar-tree">
@@ -26,6 +27,7 @@ import { groupKeyOfPath } from "../../Documents/LanguageVariants.ts";
 import { documentGroups, documentTree, indexState } from "../../State/DocumentIndex.ts";
 import { expandFolders, preferences } from "../../State/Preferences.ts";
 import FolderTreeItem from "./FolderTreeItem.vue";
+import PinnedDocuments from "./PinnedDocuments.vue";
 
 defineOptions({ name: "DocumentSidebar" });
 

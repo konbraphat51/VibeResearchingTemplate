@@ -3,6 +3,7 @@
     <div ref="scrollElement" class="document-scroll" @scroll.passive="scheduleActiveHeadingUpdate" @wheel.passive="userInteracted = true" @pointerdown="userInteracted = true" @keydown="userInteracted = true">
       <DocumentHeader ref="headerComponent" :path="path" :group="group" :modified-at="modifiedAt" @select-language="switchLanguage" />
       <article class="document-article">
+        <VolumeNavigator v-if="volumes !== null" :previous="volumeLink(volumes.previous)" :next="volumeLink(volumes.next)" />
         <p v-if="reloadNotice" class="reload-notice">{{ t("document.reloaded") }}</p>
         <p v-if="errorMessage" class="error-text">{{ errorMessage }}</p>
         <p v-else-if="rendered === null" class="muted">{{ t("document.loading") }}</p>
@@ -28,11 +29,13 @@ import DocumentHeader from "../Components/Document/DocumentHeader.vue";
 import FrontMatterTable from "../Components/Document/FrontMatterTable.vue";
 import MarkdownContent from "../Components/Document/MarkdownContent.vue";
 import OutlinePanel from "../Components/Document/OutlinePanel.vue";
-import type { DocumentLanguage } from "../Documents/LanguageVariants.ts";
+import VolumeNavigator, { type VolumeLink } from "../Components/Document/VolumeNavigator.vue";
+import type { DocumentGroup, DocumentLanguage } from "../Documents/LanguageVariants.ts";
+import { findAdjacentVolumes, volumePath } from "../Documents/RqVolumes.ts";
 import { findBlockForLine, findHeadingElement, flashElement, scrollToElement } from "../Markdown/DomTools.ts";
 import { renderMarkdown } from "../Markdown/MarkdownRenderer.ts";
 import { documentRoute } from "../RouteLocations.ts";
-import { findGroupOfPath, indexState } from "../State/DocumentIndex.ts";
+import { documentGroups, findGroupOfPath, indexState } from "../State/DocumentIndex.ts";
 import { lastDocumentChange } from "../State/LiveUpdates.ts";
 import { preferences } from "../State/Preferences.ts";
 
@@ -60,6 +63,7 @@ const activeSlug = ref("");
 const userInteracted = ref(false);
 
 const group = computed(() => findGroupOfPath(path.value));
+const volumes = computed(() => (group.value === undefined ? null : findAdjacentVolumes(documentGroups.value, group.value)));
 const rendered = computed(() => (content.value === null ? null : renderMarkdown(content.value, loadedPath.value)));
 const searchTerms = computed(() => (typeof route.query.q === "string" ? parseSearchTerms(route.query.q) : []));
 
@@ -194,6 +198,34 @@ function switchLanguage(language: DocumentLanguage): void {
   void router.push(documentRoute(target, { hi: index > 0 ? index : undefined }));
 }
 
+function volumeLink(volume: DocumentGroup | null): VolumeLink | null {
+  return volume === null ? null : { title: volume.title, to: documentRoute(volumePath(volume, path.value, preferences.documentLanguage)) };
+}
+
+/** Opens the previous (-1) or next (1) RQ volume, if there is one. */
+function openVolume(offset: -1 | 1): void {
+  const link = volumeLink((offset < 0 ? volumes.value?.previous : volumes.value?.next) ?? null);
+  if (link !== null) {
+    void router.push(link.to);
+  }
+}
+
+function onWindowKeydown(event: KeyboardEvent): void {
+  if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || (event.key !== "ArrowLeft" && event.key !== "ArrowRight")) {
+    return;
+  }
+  const target = event.target;
+  if (target instanceof HTMLElement && (target.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(target.tagName))) {
+    return;
+  }
+  if (volumes.value !== null) {
+    event.preventDefault();
+    openVolume(event.key === "ArrowLeft" ? -1 : 1);
+  }
+}
+
+window.addEventListener("keydown", onWindowKeydown);
+
 watch(path, () => void load("navigate"), { immediate: true });
 
 watch(
@@ -224,6 +256,7 @@ watch(
 );
 
 onBeforeUnmount(() => {
+  window.removeEventListener("keydown", onWindowKeydown);
   clearTimeout(noticeTimer);
   cancelAnimationFrame(frameRequest);
 });

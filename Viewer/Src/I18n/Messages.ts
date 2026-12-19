@@ -43,6 +43,19 @@ const en = {
     copyCode: "Copy",
     mermaidError: "Diagram could not be drawn",
   },
+  pins: {
+    title: "Pinned",
+    pin: "Pin",
+    pinned: "Pinned",
+    toggle: "Pin or unpin this document",
+    unpin: "Unpin",
+  },
+  volume: {
+    label: "RQ volumes",
+    previous: "Previous volume",
+    next: "Next volume",
+    keys: "← → keys switch volumes",
+  },
   outline: {
     title: "Outline",
     filterPlaceholder: "Filter headings",
@@ -106,6 +119,19 @@ const ja: MessageSchema = {
     frontMatterError: "フロントマターを解析できませんでした: {message}",
     copyCode: "コピー",
     mermaidError: "図を描画できませんでした",
+  },
+  pins: {
+    title: "ピン留め",
+    pin: "ピン留め",
+    pinned: "ピン留め中",
+    toggle: "このドキュメントをピン留め／解除",
+    unpin: "ピンを外す",
+  },
+  volume: {
+    label: "RQ 分冊",
+    previous: "前の分冊",
+    next: "次の分冊",
+    keys: "← → キーで分冊を切り替え",
   },
   outline: {
     title: "目次",
