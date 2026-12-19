@@ -101,3 +101,6 @@ Rules:
 ## Claude Notes
 
 =Claude can freely edit below this line. Use this area to share project knowledge throught different chat sessions. Capture conventions, structure, commands, and gotchas so that agents joining later stay consistent with existing decisions. To memorize local-or-user-specific memory, write in `CLAUDE.local.md` file and gitignore it.=
+
+- Document viewer: `Viewer/` (Vue 3 + Vite + TypeScript, pnpm). Start with `cd Viewer && pnpm start` (http://127.0.0.1:5180/); check with `cd Viewer && pnpm check`. It lists Markdown files via `git ls-files --cached --others --exclude-standard`, so git-ignored files (e.g. `CLAUDE.local.md`, `Data/`) are not shown. The Python checks skip `Viewer/node_modules/` because it is git-ignored.
+- Viewer heading anchors use `github-slugger`, so `file.md#heading` links written for GitHub also work in the viewer.

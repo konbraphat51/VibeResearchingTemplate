@@ -10,6 +10,7 @@ It packages the working pattern of several such projects:
 - **Central research documents**: one RQ index with the RQ sections in parts of ten, and one paper-themes document (plus literature, data sources, decisions and a rerun ledger), updated in place instead of dated copies.
 - **Quality rules** learned the hard way: review before numbers, defect classes turned into checklists and hooks, exploration separated from confirmation, no AI judgments of meaning as evidence, verified literature only.
 - **A small Python kit** (`research` CLI) that discovers analysis modules, runs them under a machine-wide slot lock and stores results with provenance, snapshots and comparisons.
+- **A document viewer** (`Viewer/`): a local web GUI with a file tree, outline, full-text search, English/Japanese switching and live reload for every Markdown file of the repository.
 
 ## Setup
 
@@ -33,6 +34,8 @@ Then start Claude Code in the repository and run `/research-init` with your rese
 
 `CLAUDE.md` is the research extension of the base rules in `CLAUDE.base.md`; Claude Code reads both.
 
+Optional: to read the documents in the viewer, install [Node.js](https://nodejs.org/) 22+ and [pnpm](https://pnpm.io/), then run `cd Viewer && pnpm install && pnpm start` (see [Viewer/README.md](Viewer/README.md)).
+
 ## Second run and later
 
 ```bash
@@ -41,6 +44,8 @@ uv run research results stale
 ```
 
 Open Claude Code; the session-start hook prints the git state and the current research state from `ResearchNotes/ResearchOverview.md`.
+
+To read the documents while Claude works, run `cd Viewer && pnpm start`; open documents reload when files change.
 
 ## Important commands
 
@@ -53,6 +58,8 @@ Open Claude Code; the session-start hook prints the git state and the current re
 | `uv run research results compare <old.json> <new.json>` | List sign flips, significance changes, large changes |
 | `uv run research results stale` | List analyses whose result is missing or older than their code |
 | `uv run black --check . && uv run ruff check . && uv run mypy && uv run pytest -q` | All checks |
+| `cd Viewer && pnpm start` | Open the document viewer at http://127.0.0.1:5180/ |
+| `cd Viewer && pnpm check` | Viewer checks (Prettier, ESLint, vue-tsc, Vitest) |
 
 Claude Code skills: `/research-init`, `/rq-cycle`, `/new-rq`, `/literature-survey`, `/paper-themes`, `/paper-package`, `/confirmatory-plan`, `/submission-check`, `/handoff`.
 
@@ -68,6 +75,7 @@ Claude Code skills: `/research-init`, `/rq-cycle`, `/new-rq`, `/literature-surve
 | `Docs/Architecture.md` | Code architecture |
 | `Src/ResearchKit/` | Analysis runner, result store, CLI |
 | `Tests/` | Tests |
+| `Viewer/` | Document viewer (Vue + Vite); see [Viewer/README.md](Viewer/README.md) |
 | `.claude/` | Subagents, skills, hooks and settings |
 | `Data/` (git-ignored, or `DATA_ROOT`) | Raw data, caches, results, review lists, papers |
 

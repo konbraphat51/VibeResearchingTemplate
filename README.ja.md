@@ -10,6 +10,7 @@ Claude Code に研究作業の大半（オープンデータの収集、分析�
 - **中央文書**：RQ 索引（RQ ごとの節は 10 件ずつの分冊）・論文テーマ案（ほかに文献、データ源、決定事項、再実行の台帳）を、日付で分けずにそれぞれ 1 つの文書で更新します。
 - **研究の質を守る決まり**：レビューを通るまで数値を書かない、見つけた欠陥の種類をチェックリストとフックにする、探索と確証を分ける、意味の判定を AI の根拠にしない、照合済みの文献だけを引用する。
 - **小さな Python のキット**（`research` コマンド）：分析モジュールを自動で見つけ、マシン全体のスロットロックの下で実行し、結果を来歴・スナップショット・差分とともに保存します。
+- **ドキュメントビューワー**（`Viewer/`）：リポジトリのすべての Markdown を、ファイルツリー・目次・全文検索・英日の切替・自動再読み込みつきで読めるローカルの Web GUI です。
 
 ## セットアップ
 
@@ -33,6 +34,8 @@ uv run pytest -q
 
 `CLAUDE.md` は `CLAUDE.base.md`（共通の規約）の研究向けの拡張です。Claude Code は両方を読みます。
 
+任意：ビューワーで文書を読むには、[Node.js](https://nodejs.org/) 22 以降と [pnpm](https://pnpm.io/) を入れ、`cd Viewer && pnpm install && pnpm start` を実行します（[Viewer/README.ja.md](Viewer/README.ja.md) を参照）。
+
 ## 2 回目以降
 
 ```bash
@@ -41,6 +44,8 @@ uv run research results stale
 ```
 
 Claude Code を開くと、セッション開始時のフックが git の状態と `ResearchNotes/ResearchOverview.md` の「現在の状況」を表示します。
+
+Claude の作業中に文書を読むには `cd Viewer && pnpm start` を実行します。ファイルが変わると開いている文書も再読み込みされます。
 
 ## 主なコマンド
 
@@ -53,6 +58,8 @@ Claude Code を開くと、セッション開始時のフックが git の状態
 | `uv run research results compare <前.json> <後.json>` | 符号の反転・有意性の変化・大きな変化を一覧 |
 | `uv run research results stale` | 結果がないか、コードより古い分析の一覧 |
 | `uv run black --check . && uv run ruff check . && uv run mypy && uv run pytest -q` | すべての確認 |
+| `cd Viewer && pnpm start` | ドキュメントビューワーを http://127.0.0.1:5180/ で開く |
+| `cd Viewer && pnpm check` | ビューワーの確認（Prettier、ESLint、vue-tsc、Vitest） |
 
 ## Claude Code への依頼の例
 
@@ -83,6 +90,7 @@ Claude Code を開くと、セッション開始時のフックが git の状態
 | `Docs/Architecture.ja.md` | コードの構成 |
 | `Src/ResearchKit/` | 分析の実行、結果の保存、CLI |
 | `Tests/` | テスト |
+| `Viewer/` | ドキュメントビューワー（Vue + Vite）。[Viewer/README.ja.md](Viewer/README.ja.md) を参照 |
 | `.claude/` | サブエージェント、スキル、フック、設定 |
 | `Data/`（git 管理外、または `DATA_ROOT`） | 生データ、キャッシュ、結果、人が読む一覧、論文の PDF |
 

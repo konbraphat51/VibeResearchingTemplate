@@ -104,3 +104,7 @@ A confirmatory data root is a separate folder passed with `--data-root`; its res
 | `WarnUncommitted.py` | Stop | Reminds once about uncommitted changes |
 
 Hooks use only the standard library and run with `uv run --no-project python`; they fail open.
+
+## Document viewer `Viewer/`
+
+A Vue 3 + Vite app for reading the repository's Markdown files. A Vite plugin (`Viewer/Server/`) serves a read-only API over the repository root and pushes file changes to the page; the app (`Viewer/Src/`) renders documents with markdown-it, pairs `X.md`/`X.ja.md`, and provides the file tree, outline and full-text search. It does not depend on the Python package. Details and diagrams: [Viewer/README.md](../Viewer/README.md#architecture).

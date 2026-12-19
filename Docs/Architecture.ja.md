@@ -104,3 +104,7 @@ sequenceDiagram
 | `WarnUncommitted.py` | Stop | 未コミットの変更を 1 回だけ知らせる |
 
 フックは標準ライブラリだけを使い、`uv run --no-project python` で動きます。フック自体が失敗したときは作業を止めません。
+
+## ドキュメントビューワー `Viewer/`
+
+リポジトリの Markdown を読むための Vue 3 + Vite のアプリです。Vite プラグイン（`Viewer/Server/`）がリポジトリのルートを読む読み取り専用の API を提供し、ファイルの変更をページに送ります。アプリ（`Viewer/Src/`）は markdown-it で文書を描画し、`X.md`/`X.ja.md` を対にまとめ、ファイルツリー・目次・全文検索を提供します。Python パッケージには依存しません。詳細と図: [Viewer/README.ja.md](../Viewer/README.ja.md#構成)。
