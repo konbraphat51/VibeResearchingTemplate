@@ -21,3 +21,7 @@ CLAUDE.local.md
 # OS / editors
 .DS_Store
 Thumbs.db
+
+# Document viewer (Viewer/)
+node_modules/
+Viewer/dist/
