@@ -25,3 +25,4 @@ Thumbs.db
 # Document viewer (Viewer/)
 node_modules/
 Viewer/dist/
+.playwright-mcp/
