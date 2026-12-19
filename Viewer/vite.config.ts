@@ -13,6 +13,8 @@ const repositoryRoot = path.resolve(process.env.VIEWER_ROOT ?? path.join(viewerF
 export default defineConfig({
   // The document API watches the whole repository, so it stays off under Vitest.
   plugins: process.env.VITEST ? [vue()] : [vue(), createDocumentApiPlugin(repositoryRoot)],
+  // vue-i18n build flags: Composition API only, no devtools in production.
+  define: { __VUE_I18N_FULL_INSTALL__: true, __VUE_I18N_LEGACY_API__: false, __INTLIFY_PROD_DEVTOOLS__: false },
   server: { host: "127.0.0.1", port: 5180 },
   preview: { host: "127.0.0.1", port: 5180 },
   test: { include: ["Tests/**/*Test.ts"], environment: "node" },
