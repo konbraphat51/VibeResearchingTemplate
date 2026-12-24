@@ -29,7 +29,7 @@ Format: [Templates/PaperThemeEntry.md](../../Templates/PaperThemeEntry.md). Valu
 
 ## Issues common to all themes
 
-<!-- Limits of the data, need for confirmation and other points that apply to every theme -->
+<!-- Limits of the data and other points that apply to every theme -->
 
 ## Recommended course
 

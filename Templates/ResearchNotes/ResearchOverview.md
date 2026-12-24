@@ -17,9 +17,8 @@ The interest, scope, data, decisions and current state of this research in one p
 
 | ID | Data source | Role | Status |
 | --- | --- | --- | --- |
-| [S01](DataSources.md#s01) | | exploratory / confirmatory / auxiliary | |
+| [S01](DataSources.md#s01) | | main / auxiliary | |
 
-- **Separation of exploratory and confirmatory data**: <the confirmatory data root, or a range of a random order; "undecided" if not decided yet>
 - **Location of data**: `DATA_ROOT` (`.env`)
 
 ## Current state

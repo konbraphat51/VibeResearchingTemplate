@@ -29,7 +29,7 @@ Index and batches: [ResearchQuestions.md](../ResearchQuestions.md)
 ```
 
 - **Status**: `proposed` → `in progress` → `provisional` (run, not yet reviewed) → `reviewed`. Also `on hold` and `rejected` (give the reason in the section).
-- **Verdict**: `supported` / `not supported` / `equivalent to zero` / `inconclusive` / `descriptive only` / `—` (not run). The verdict is exploratory by default; do not rephrase it as stronger.
+- **Verdict**: `supported` / `not supported` / `equivalent to zero` / `inconclusive` / `descriptive only` / `—` (not run). Do not rephrase it as stronger.
 - Rewrite the row every time the status, verdict or finding changes.
 
 ## Section format
@@ -42,7 +42,6 @@ Write the first part at proposal time, and add the rest as the work proceeds. Ma
 ## RQ001: <title>
 
 - **Status**: proposed / in progress / provisional / reviewed (YYYY-MM-DD, the review's main point in one line)
-- **Analysis type**: exploratory / confirmatory (if confirmatory, link to the plan)
 - **Code**: `Src/ResearchKit/Analyses/Rq001<Name>.py`, run with `uv run research analyze RQ001`
 - **Source of the numbers**: RQ001 in `Results.json` (commit `<short SHA>`, YYYY-MM-DD)
 - **Proposed on, origin**: YYYY-MM-DD; which request, work or earlier RQ it came from.
@@ -79,7 +78,7 @@ Write the first part at proposal time, and add the rest as the work proceeds. Ma
 
 ### Limitations
 
-- Sample bias, validity of measurement, power, the fact that it is exploratory.
+- Sample bias, validity of measurement, power.
 
 ### Corrections
 
@@ -94,6 +93,7 @@ Write the first part at proposal time, and add the rest as the work proceeds. Ma
 
 ## Rules for writing results
 
+- Do not mark an RQ as exploratory or confirmatory. Only if the user explicitly asked for that split, add `- **Analysis type**: exploratory / confirmatory (link to the plan)` below **Status**.
 - The status stays `provisional` until the review (`rq-reviewer`) passes. Do not put its numbers in `PaperThemes.md` or anywhere outward-facing.
 - Copy numbers only from the output of `uv run research results show RQ001`.
 - If word lists or definitions were changed after seeing results, report both versions and say that they changed.

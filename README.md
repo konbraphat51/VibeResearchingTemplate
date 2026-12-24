@@ -6,9 +6,9 @@ A template repository for research in which Claude Code does most of the work �
 
 It packages the working pattern of several such projects:
 
-- **A staged workflow** (setup → background → free exploration → paper themes → deepening → paper package → confirmation → writing), each stage with a Claude Code skill and document templates.
+- **A staged workflow** (setup → background → free exploration → paper themes → deepening → paper package → writing, with an optional confirmation stage run only on request), each stage with a Claude Code skill and document templates.
 - **Central research documents**: one RQ index with the RQ sections in parts of ten, and one paper-themes document (plus literature, data sources, decisions and a rerun ledger), updated in place instead of dated copies.
-- **Quality rules** learned the hard way: review before numbers, defect classes turned into checklists and hooks, exploration separated from confirmation, no AI judgments of meaning as evidence, verified literature only.
+- **Quality rules** learned the hard way: review before numbers, defect classes turned into checklists and hooks, no AI judgments of meaning as evidence, verified literature only. Preregistration, freezing and an exploratory/confirmatory split are off unless you explicitly ask for them.
 - **A small Python kit** (`research` CLI) that discovers analysis modules, runs them under a machine-wide slot lock and stores results with provenance, snapshots and comparisons.
 - **A document viewer** (`Viewer/`): a local web GUI with a file tree, outline, full-text search, English/Japanese switching and live reload for every Markdown file of the repository.
 
@@ -61,7 +61,7 @@ To read the documents while Claude works, run `cd Viewer && pnpm start`; open do
 | `cd Viewer && pnpm start` | Open the document viewer at http://127.0.0.1:5180/ |
 | `cd Viewer && pnpm check` | Viewer checks (Prettier, ESLint, vue-tsc, Vitest) |
 
-Claude Code skills: `/research-init`, `/rq-cycle`, `/new-rq`, `/literature-survey`, `/paper-themes`, `/paper-package`, `/confirmatory-plan`, `/submission-check`, `/handoff`.
+Claude Code skills: `/research-init`, `/rq-cycle`, `/new-rq`, `/literature-survey`, `/paper-themes`, `/paper-package`, `/confirmatory-plan` (only on explicit request), `/submission-check`, `/handoff`.
 
 ## Layout
 

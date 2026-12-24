@@ -29,7 +29,6 @@ Create as `ResearchNotes/Papers/<ThemeId>/PaperFlow.md`. Material from which the
 - **Data**: data source, period, inclusion criteria, counts.
 - **Variables**: definitions of outcome and predictors.
 - **Analysis**: leave the parts that follow the original method to the citation; describe only what was changed, with the reason.
-- **Confirmatory or exploratory**: if exploratory, say so.
 
 ## 4. Results
 
@@ -43,7 +42,7 @@ Create as `ResearchNotes/Papers/<ThemeId>/PaperFlow.md`. Material from which the
 - Interpretation of the results; which hypotheses they support.
 - **What this does not show**: causation, generalization, etc.
 - Limitations.
-- Future work (mention the confirmatory plan if there is one).
+- Future work.
 
 ## 6. Conclusion
 

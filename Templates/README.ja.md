@@ -50,7 +50,7 @@
 | [Paper/PaperFlow.ja.md](Paper/PaperFlow.ja.md) | `ResearchNotes/Papers/<ThemeId>/PaperFlow.md` | 6. 論文化パッケージ |
 | [Paper/AnalysisNotebook.ja.md](Paper/AnalysisNotebook.ja.md) | `ResearchNotes/Papers/<ThemeId>/AnalysisNotebook.ipynb` の書き方 | 6. 論文化パッケージ |
 | [Paper/RefereeReview.ja.md](Paper/RefereeReview.ja.md) | `ResearchNotes/Papers/<ThemeId>/RefereeReview.md` | 5〜6. 深掘り・論文化 |
-| [Paper/ConfirmatoryPlan.ja.md](Paper/ConfirmatoryPlan.ja.md) | `ResearchNotes/Papers/<ThemeId>/ConfirmatoryPlan.md` | 7. 確証の設計 |
+| [Paper/ConfirmatoryPlan.ja.md](Paper/ConfirmatoryPlan.ja.md) | `ResearchNotes/Papers/<ThemeId>/ConfirmatoryPlan.md` | 7. 確証の設計（明示的な指示があるときだけ） |
 | [Paper/SubmissionCheck.ja.md](Paper/SubmissionCheck.ja.md) | `ResearchNotes/Papers/<ThemeId>/SubmissionCheck.md` | 8. 執筆 |
 | [AgentRequest.ja.md](AgentRequest.ja.md) | 別のエージェントへの依頼書（チャットに貼る） | 随時 |
 | [Handoff.ja.md](Handoff.ja.md) | 別のセッションへの引き継ぎ（チャットに出力） | 随時 |
@@ -61,12 +61,14 @@
 
 - 平易な言葉で書く。題や見出しは、対象・データ・方法か、問いそのものにする。洒落た言い回しや造語を使わない。
 - 1 つの箇条に 1 つの主張。区間は `推定値 [下限, 上限]`、標本サイズを必ず添える。
-- 探索の結果は「見られた」と書き、「確かめた」「示した」と書かない。
+- 結果は、証拠が支える以上に強く書かない。ユーザーが明示的に指示しない限り、探索・確証の区別を付けない（`CLAUDE.md` §3 の規則 8）。
 - 数値は公式の結果（`uv run research results show RQnnn`）からだけ取る。レビュー前の数値には「暫定」と付ける。
 - 他の文書の内容は繰り返さず、エントリへのリンク（例：`Rqs/Rq041to050.md#rq042`）で指す。
 - 節の見出しの直前に `<a id="rq001"></a>` のような小文字のアンカーを置く。見出しに日本語が入っても、`Rqs/Rq001to010.md#rq001` でリンクできるようにするため。
 
 ## ラベル
+
+`確証待ち` は、ユーザーが確証を指示したときだけ使う。
 
 表や状態の欄で使う決まった言葉。英語との対応は [README.md](README.md#labels) の表にある。1 つのプロジェクトの中で言語を混ぜない。
 
@@ -74,7 +76,7 @@
 | --- | --- |
 | RQ の状態 | 提案 / 実施中 / 暫定 / レビュー済 / 保留 / 却下 |
 | RQ の判定 | 支持 / 不支持 / ゼロと同等 / 判定不能 / 記述のみ / — |
-| 区分 | 探索 / 確証 |
+| 区分（区別を指示されたときだけ） | 探索 / 確証 |
 | テーマでの RQ の役割 | 主結果 / 仕組み / 境界条件 / 対立仮説の排除 / 頑健性 / 記述 |
 | 新規性 | 新規 / 新規寄り / 部分的に新規 / 既知（追試） |
 | 価値 | ★★★ / ★★ / ★ |

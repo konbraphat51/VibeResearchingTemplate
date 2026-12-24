@@ -22,8 +22,8 @@
 - **テーマ**：T01。テーマの問い：<全文を写す>。写した時点の価値・新規性・投稿までの距離：<日付つきで写す>。
 - **出どころ**：[PaperThemes.md#t01](../../PaperThemes.md#t01)、YYYY-MM-DD に転記、commit `<SHA>`
 - **版と形式**：<例：国内学会の口頭発表、日本語 2 段組み 6 頁> / <想定する投稿先>
-- **区分**：探索の結果による速報 / 確証の結果による本論文
-- **状態**：<作成中 / 文案完成 / 確証待ち / 執筆中（本文はユーザー） / 投稿済み>
+- **区分**：速報 / 本論文
+- **状態**：<作成中 / 文案完成 / 確証待ち（ユーザーが指示したときだけ） / 執筆中（本文はユーザー） / 投稿済み>
 - **原稿**：<ユーザーが書く原稿の場所。例：`Writing/T01/Main.tex`。Claude は編集しない>
 
 ## 主張
@@ -39,7 +39,7 @@
 | [PaperFlow.md](PaperFlow.md) | 論文の流れ（箇条書きの詳細な文案、図表つき） | |
 | `AnalysisNotebook.ipynb` | 主張を支える分析を独立に再現するノートブック | |
 | [RefereeReview.md](RefereeReview.md) | 査読者の立場からの精査と対応 | |
-| [ConfirmatoryPlan.md](ConfirmatoryPlan.md) | 確証の計画（確証を行う場合） | |
+| [ConfirmatoryPlan.md](ConfirmatoryPlan.md) | 確証の計画（ユーザーが明示的に指示したときだけ。なければこの行を消す） | |
 | [SubmissionCheck.md](SubmissionCheck.md) | 投稿前の監査 | |
 | `Figures/` | 論文用の図（再現ノートブックが出力） | |
 

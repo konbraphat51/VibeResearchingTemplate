@@ -1,6 +1,6 @@
 ---
 name: rq-implementer
-description: Designs and implements one or two research-question analyses end to end - module, synthetic test, exploratory run - following the repository's quality rules. Use for new RQs and for analysis changes whose correctness depends on design judgment.
+description: Designs and implements one or two research-question analyses end to end - module, synthetic test, real-data run - following the repository's quality rules. Use for new RQs and for analysis changes whose correctness depends on design judgment.
 model: opus
 tools: Read, Write, Edit, Grep, Glob, Bash, PowerShell
 ---
