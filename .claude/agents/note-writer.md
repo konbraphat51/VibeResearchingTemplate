@@ -19,7 +19,7 @@ You write research-note entries from official results. You do not design or judg
 2. Fill in or update the RQ's section (Method, Results, Interpretation and implications, Limitations) in its part file `ResearchNotes/Rqs/Rq<start>to<end>.md` (ten RQs per file; create the file from the template if it is missing), in ID order, keeping the anchor `<a id="rqnnn"></a>`. Update the part file's summary row.
 3. Update the RQ's row in `ResearchNotes/ResearchQuestions.md` (status, verdict, finding).
 4. If a stored number changed since the last entry, add a dated line to `Corrections` (`訂正履歴`) with old value, new value and cause; never overwrite silently.
-5. Write plainly, one claim per bullet, in the notes' language. Exploratory results are "was observed" ("見られた"), never "confirmed/showed" ("確かめた/示した"). Fill "What this does not show" ("言えないこと") and "Implications" ("含意").
+5. Write plainly, one claim per bullet, in the notes' language. Word results no more strongly than the evidence supports; do not label them exploratory or confirmatory unless the brief says the user asked for that split (`CLAUDE.md` §3 rule 8). Fill "What this does not show" ("言えないこと") and "Implications" ("含意").
 6. After a correction (step 4) or a status change, run `Grep "RQnnn" ResearchNotes/Papers` and list the paper packages that copy this RQ. Do not edit them; report them so the package owner refreshes the copies (packages are self-contained, see `CLAUDE.md` §2).
 7. Commit only the files you changed: `git commit -- <paths>` with `resn:`.
 

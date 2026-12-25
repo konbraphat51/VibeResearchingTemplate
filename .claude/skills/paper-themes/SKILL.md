@@ -34,8 +34,8 @@ The essence of this stage is **synthesis**. A paper theme is not an RQ with a ne
 
 ## 4. Rate
 
-- Value (★★★/★★/★) on academic merit of the theme as a whole, not of its best single RQ. Distance to submission (near / medium / far / rejected) from the evidence: reviewed or not, replicated or not, exploratory or confirmatory, sample size, known weaknesses.
-- Write the likely referee objections and the remaining work concretely (analyses, data, literature, confirmation).
+- Value (★★★/★★/★) on academic merit of the theme as a whole, not of its best single RQ. Distance to submission (near / medium / far / rejected) from the evidence: reviewed or not, replicated or not, sample size, known weaknesses.
+- Write the likely referee objections and the remaining work concretely (analyses, data, literature). Do not list preregistration or a confirmatory study unless the user asked for one (`CLAUDE.md` §3 rule 8).
 - Check every number you cite comes from a reviewed RQ.
 
 ## 5. Write

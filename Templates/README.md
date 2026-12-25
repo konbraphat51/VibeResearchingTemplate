@@ -50,7 +50,7 @@ There are three kinds of templates:
 | [Paper/PaperFlow.md](Paper/PaperFlow.md) | `ResearchNotes/Papers/<ThemeId>/PaperFlow.md` | 6. Paper package |
 | [Paper/AnalysisNotebook.md](Paper/AnalysisNotebook.md) | how to write `ResearchNotes/Papers/<ThemeId>/AnalysisNotebook.ipynb` | 6. Paper package |
 | [Paper/RefereeReview.md](Paper/RefereeReview.md) | `ResearchNotes/Papers/<ThemeId>/RefereeReview.md` | 5–6. Deepening, paper package |
-| [Paper/ConfirmatoryPlan.md](Paper/ConfirmatoryPlan.md) | `ResearchNotes/Papers/<ThemeId>/ConfirmatoryPlan.md` | 7. Confirmation |
+| [Paper/ConfirmatoryPlan.md](Paper/ConfirmatoryPlan.md) | `ResearchNotes/Papers/<ThemeId>/ConfirmatoryPlan.md` | 7. Confirmation (only on explicit request) |
 | [Paper/SubmissionCheck.md](Paper/SubmissionCheck.md) | `ResearchNotes/Papers/<ThemeId>/SubmissionCheck.md` | 8. Writing |
 | [AgentRequest.md](AgentRequest.md) | a request to another agent (pasted into a chat) | any time |
 | [Handoff.md](Handoff.md) | a handoff to another session (output in the chat) | any time |
@@ -61,12 +61,14 @@ There are three kinds of templates:
 
 - Write plainly. Titles and headings name the object, data and method, or state the question. No catchy phrases or coined terms.
 - One claim per bullet. Intervals as `estimate [lower, upper]`, always with the sample size.
-- Write exploratory results as "was observed", never "confirmed" or "showed".
+- Word results no more strongly than the evidence supports. Do not label them exploratory or confirmatory unless the user explicitly asked for that split (`CLAUDE.md` §3 rule 8).
 - Take numbers only from the official results (`uv run research results show RQnnn`). Mark numbers before review as provisional.
 - Do not repeat other documents; link to the entry (e.g. `Rqs/Rq041to050.md#rq042`).
 - Put a lower-case anchor such as `<a id="rq001"></a>` right before an entry's heading, so `Rqs/Rq001to010.md#rq001` works even when the heading contains non-ASCII text.
 
 ## Labels
+
+`awaiting confirmation` (`確証待ち`) is used only when the user asked for confirmation.
 
 Fixed labels used in tables and status fields. Use the column of the notes' language; never mix languages in one project.
 
@@ -74,7 +76,7 @@ Fixed labels used in tables and status fields. Use the column of the notes' lang
 | --- | --- | --- |
 | RQ status | proposed / in progress / provisional / reviewed / on hold / rejected | 提案 / 実施中 / 暫定 / レビュー済 / 保留 / 却下 |
 | RQ verdict | supported / not supported / equivalent to zero / inconclusive / descriptive only / — | 支持 / 不支持 / ゼロと同等 / 判定不能 / 記述のみ / — |
-| Analysis type | exploratory / confirmatory | 探索 / 確証 |
+| Analysis type (only if the user asked for the split) | exploratory / confirmatory | 探索 / 確証 |
 | Role of an RQ in a theme | main result / mechanism / boundary condition / rival ruled out / robustness / description | 主結果 / 仕組み / 境界条件 / 対立仮説の排除 / 頑健性 / 記述 |
 | Novelty | new / mostly new / partly new / known (replication) | 新規 / 新規寄り / 部分的に新規 / 既知（追試） |
 | Value | ★★★ / ★★ / ★ | ★★★ / ★★ / ★ |

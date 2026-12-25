@@ -19,7 +19,7 @@ def resolve_data_root(override: str | Path | None = None) -> Path:
     """Returns the data root: the override, else DATA_ROOT from the environment or .env, else ./Data.
 
     Args:
-        override: An explicit data root, e.g. a confirmatory root given on the command line.
+        override: An explicit data root, e.g. one given on the command line.
     """
     if override is not None and str(override) != "":
         return Path(override).resolve()

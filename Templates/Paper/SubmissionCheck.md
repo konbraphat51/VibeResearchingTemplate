@@ -43,7 +43,8 @@ Create as `ResearchNotes/Papers/<ThemeId>/SubmissionCheck.md`. Before submission
 
 ### 5. Confirmation
 
-- Whether each claim was tested on data other than the data that generated it. If not, whether it is stated as exploratory. Whether a confirmatory plan exists.
+- Only if the user asked for a confirmatory plan: whether the run followed it, and its deviations. Otherwise write "not applicable"; the absence of a plan is not a problem.
+- Whether the text claims a preregistration or confirmation on separate data that did not happen.
 
 ### 6. Citations
 
@@ -53,7 +54,7 @@ Create as `ResearchNotes/Papers/<ThemeId>/SubmissionCheck.md`. Before submission
 ### 7. Wording
 
 - Whether coined terms or clever phrases remain. Whether terms are the field's established names.
-- Whether "confirmed" or "showed" is used for exploratory results.
+- Whether any claim is worded more strongly than its evidence supports.
 
 ### 8. Ethics and data
 

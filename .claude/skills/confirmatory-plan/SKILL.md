@@ -1,11 +1,13 @@
 ---
 name: confirmatory-plan
-description: Writes or revises the confirmatory plan (preregistration) for a paper theme - hypotheses, separated data, tests and correction, power, the condition to run once, sensitivity analyses and human-reading lists - before new data is read. Use when exploratory results need confirmation on data not used to generate them.
+description: Writes or revises the confirmatory plan (preregistration) for a paper theme - hypotheses, separated data, tests and correction, power, the condition to run once, sensitivity analyses and human-reading lists - before new data is read. Use ONLY when the user explicitly asks for a confirmatory plan, preregistration or freeze ("確証の計画", "事前登録", "凍結"); never start or propose it on your own.
 ---
 
 # Confirmatory plan (stage 7)
 
 Arguments: the theme ID.
+
+Run this only on the user's explicit request (`CLAUDE.md` §3 rule 8). If the user did not ask for it, stop and go on without a plan. The exploratory/confirmatory labels below apply only to the theme the user named.
 
 ## 1. Separate the data
 

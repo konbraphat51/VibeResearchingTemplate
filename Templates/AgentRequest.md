@@ -32,7 +32,7 @@ The form of a request when work is handed to another agent (another session, ano
 
 ## Shared rules
 
-- **Data**: <data that may be used, data that is read-only, data that must not be read (confirmatory data)>
+- **Data**: <data that may be used, data that is read-only, data that must not be read, if any>
 - **Baseline of comparison**: <primary and the ones reported alongside>
 - **Judgments of meaning**: AI classifications are not evidence for claims. Where meaning must be checked, export a list (location, masking, seed).
 - **Fixed**: <files, definitions and tags that must not change>

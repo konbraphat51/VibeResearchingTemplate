@@ -92,7 +92,7 @@ sequenceDiagram
 
 Literature PDFs go to the repository's git-ignored `Data/Papers/` (small, read by agents), whatever `DATA_ROOT` is.
 
-A confirmatory data root is a separate folder passed with `--data-root`; its results are stored under its own `Results/`.
+Another data root can be passed with `--data-root`; its results are stored under its own `Results/`. A separate root for confirmatory data is used only when the user explicitly asks for one.
 
 ## Hooks
 

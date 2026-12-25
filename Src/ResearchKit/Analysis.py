@@ -11,7 +11,7 @@ class AnalysisContext:
     """Everything an analysis may depend on besides its own code.
 
     Attributes:
-        data_root: Root of the data the analysis reads (exploratory or confirmatory).
+        data_root: Root of the data the analysis reads.
         figures_dir: Folder to save figures into.
         seed: Seed for every random draw, so runs are reproducible.
     """

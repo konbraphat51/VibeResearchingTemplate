@@ -22,8 +22,8 @@ Every file in a package folder must be auditable by someone who has only this fo
 - **Theme**: T01. Theme question: <copied in full>. Value, novelty and distance to submission when copied: <copied, with the date>.
 - **Source pointer**: [PaperThemes.md#t01](../../PaperThemes.md#t01), copied YYYY-MM-DD, commit `<SHA>`
 - **Version and format**: <e.g. oral presentation at a domestic conference, Japanese, two columns, 6 pages> / <intended venue>
-- **Type**: preliminary report from exploratory results / full paper from confirmatory results
-- **Status**: <in preparation / draft material complete / awaiting confirmation / writing (text by the user) / submitted>
+- **Type**: preliminary report / full paper
+- **Status**: <in preparation / draft material complete / awaiting confirmation (only if the user asked for it) / writing (text by the user) / submitted>
 - **Manuscript**: <where the user's manuscript is, e.g. `Writing/T01/Main.tex`. Claude does not edit it>
 
 ## Claims
@@ -39,7 +39,7 @@ Every file in a package folder must be auditable by someone who has only this fo
 | [PaperFlow.md](PaperFlow.md) | flow of the paper (detailed bulleted draft with figures and tables) | |
 | `AnalysisNotebook.ipynb` | notebook that independently reproduces the analyses behind the claims | |
 | [RefereeReview.md](RefereeReview.md) | scrutiny from a reviewer's standpoint and responses | |
-| [ConfirmatoryPlan.md](ConfirmatoryPlan.md) | confirmatory plan (if confirmation is done) | |
+| [ConfirmatoryPlan.md](ConfirmatoryPlan.md) | confirmatory plan (only if the user explicitly asked for one; otherwise delete this row) | |
 | [SubmissionCheck.md](SubmissionCheck.md) | pre-submission audit | |
 | `Figures/` | figures for the paper (output by the notebook) | |
 

@@ -24,7 +24,7 @@ For each theme, add one row to the overview table and one section to `ResearchNo
   - ★: descriptive, or a report of a method.
 - **Novelty**: `new` / `mostly new` / `partly new` / `known (replication)`. Judged against the closest prior work.
 - **Distance to submission**: `near` (only extra checks) / `medium` (the analyses need strengthening) / `far` (redesign or new data needed) / `rejected` (fell apart under checking).
-- **Status**: `candidate` / `deepening` / `packaging` (`Papers/<ID>/` exists) / `awaiting confirmation` / `writing` / `submitted` / `withdrawn`.
+- **Status**: `candidate` / `deepening` / `packaging` (`Papers/<ID>/` exists) / `awaiting confirmation` (only if the user asked for confirmation) / `writing` / `submitted` / `withdrawn`.
 
 ## Section format
 
@@ -45,9 +45,9 @@ For each theme, add one row to the overview table and one section to `ResearchNo
 - **Missing analyses**: analyses the storyline needs but lacks; candidate RQs to add with `/rq-cycle`.
 - **Closest prior work**: key (`Literature.md`) and how the theme's question as a whole differs.
 - **Novelty and reason**: even if each finding is known, the combination can be new if it answers an open question. Give the reason.
-- **Current strength of evidence**: exploratory or confirmatory, replicated or not, effect size and interval, sample.
+- **Current strength of evidence**: replicated or not, effect size and interval, sample.
 - **Weaknesses and expected reviewer objections**: confounding, sample bias, measurement, points prone to overstatement.
-- **Remaining work to submission**: analysis, data, literature, confirmation, in that order, concretely.
+- **Remaining work to submission**: analysis, data, literature, in that order, concretely.
 - **Intended venue**: conference or journal and format (e.g. domestic oral presentation, 6 pages; journal, 12 pages).
 - **One claim per paper**: one central claim supported by several RQs (not one RQ per paper). If there are two central claims, split the theme or say which is primary.
 - **History**: YYYY-MM-DD: <created / verdict changed / scope split (which claim moved to which theme)>

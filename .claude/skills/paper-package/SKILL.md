@@ -18,7 +18,7 @@ Arguments: the theme ID (e.g. `T03`) and, if given, the version and format (e.g.
 - Read the theme's section in `PaperThemes.md` and the sections of its RQs, then copy into the README the theme question, the claims' basis and, for each RQ used, its question, data, fixed definitions, key results, review status and corrections (README "Analyses used"). Take numbers from `uv run research results show RQnnn`, not from the notes.
 - Create `ResearchNotes/Papers/<ThemeId>[_<Version>]/README.md` from `Templates/Paper/README.md`. Use the templates and labels of the notes' language (`CLAUDE.md` §2). Fix the 1–3 claims of this version; list what is moved out and where.
 - If the user splits versions (e.g. a 6-page preliminary report and a 12-page journal article), propose the structure of each first and agree on which claims go where.
-- Note whether the data is exploratory; if size or period was never justified, say so in the README.
+- If the size or period of the data was never justified, say so in the README.
 
 ## 2. Related literature
 
@@ -48,5 +48,5 @@ Arguments: the theme ID (e.g. `T03`) and, if given, the version and format (e.g.
 ## 7. Commit and report
 
 - Update the theme's status in `PaperThemes.md` (`packaging`) and the table in `ResearchNotes/Papers/README.md`. Commit each file (`resn:`).
-- Report: the claims, the figures, open weaknesses, works to fetch by hand, and whether a confirmatory plan is advisable (`/confirmatory-plan`).
+- Report: the claims, the figures, open weaknesses and works to fetch by hand. Do not propose a confirmatory plan (`CLAUDE.md` §3 rule 8).
 - Never edit the user's manuscript files.

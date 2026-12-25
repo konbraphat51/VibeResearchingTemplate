@@ -1,4 +1,4 @@
-# CLAUDE.md — Research Extension v1.0.0
+# CLAUDE.md — Research Extension v1.1.0
 
 Check the newest version in [GitHub](https://github.com/konbraphat51/VibeResearchingTemplate/blob/main/CLAUDE.md) every Monday (Last checked: 2026/12/24). If newer, replace `## User Requests` with the newest document and update the version number, and be careful not to erace `## Claude Notes`. Even if not newer, update the "Last checked" date in this line so that you don't have to make a duplicated fetch. If you notice it has not been updated since last Monday, update.
 
@@ -14,7 +14,7 @@ This file is a **research extension** of the user's base rules. Read the base ru
 
 Claude does almost all of the research work: collecting data, writing analysis code, running it, reading literature and writing notes. The user steers: sets the interest, decides when to widen and when to narrow, picks which results matter, checks Claude's output with short questions, and writes the paper text.
 
-The work moves through these stages. Stages 3 to 5 repeat many times.
+The work moves through these stages. Stages 3 to 5 repeat many times. Stage 7 is optional: skip it unless the user explicitly asks for it (§3 rule 8).
 
 | Stage               | What                                                                                                                                                                                                                 | Skill                      | Output                                                                                         |
 | ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------- | ---------------------------------------------------------------------------------------------- |
@@ -24,7 +24,7 @@ The work moves through these stages. Stages 3 to 5 repeat many times.
 | 4. Paper themes     | Synthesize several RQ results into paper-level questions (a storyline in which each RQ plays a role; a single RQ is a finding, not a theme); check novelty against literature; rate value and distance to submission | `/paper-themes`            | `PaperThemes.md`                                                                               |
 | 5. Deepening        | Plan and run the analyses a chosen theme needs; answer external reviews                                                                                                                                              | `/rq-cycle` (with a theme) | same central documents                                                                         |
 | 6. Paper package    | Literature, paper flow, reproducible notebook for one theme                                                                                                                                                          | `/paper-package`           | `ResearchNotes/Papers/<ThemeId>/`                                                              |
-| 7. Confirmation     | Fix hypotheses and tests before new data is read                                                                                                                                                                     | `/confirmatory-plan`       | `Papers/<ThemeId>/ConfirmatoryPlan.md`                                                         |
+| 7. Confirmation (only on explicit request) | Fix hypotheses and tests before new data is read                                                                                                                                                                     | `/confirmatory-plan`       | `Papers/<ThemeId>/ConfirmatoryPlan.md`                                                         |
 | 8. Writing          | The user writes the paper; Claude supplies figures, numbers and draft material                                                                                                                                       | `/submission-check`        | `Papers/<ThemeId>/SubmissionCheck.md`                                                          |
 
 Other skills: `/literature-survey` (survey and verify literature for any topic, RQ or theme; records in `Literature.md`), `/new-rq` (scaffold one analysis module), `/handoff` (hand work to another session or agent).
@@ -64,6 +64,12 @@ Rules:
 5. **Separate value from schedule.** In `PaperThemes.md`, value (★), novelty and distance to submission are separate columns. Never rank by a mix of them.
 6. **Plain wording.** Titles, headings and labels say literally what they mean (object, data, method or a question). No catchy phrases, no coined terms presented as established terms; use the field's established name or define the term once.
 7. **Stay with the original method.** Use a published method as published. State exactly what differs and why; do not add home-made variants for convenience.
+8. **No preregistration, freezing or exploratory/confirmatory split unless the user explicitly asks.** By default:
+   - Do not write a confirmatory plan, preregister, add freeze tags, freeze code or hypotheses, hold data out for later confirmation, or restrict reading of data. Do not run `/confirmatory-plan`, and do not propose these steps or list their absence as remaining work, a weakness or a submission blocker.
+   - Do not label RQs, data, results or papers as exploratory or confirmatory, and do not ask the user which they are. Use all available data for any question.
+   - An explicit request names the thing itself ("preregister", "freeze", "confirmatory plan", "separate exploration from confirmation"; 「事前登録」「凍結」「確証の計画」「探索と確証を分けて」). Free analysis, deepening, a paper package, a submission check or a delegated decision ("判断は任せます") is not one. A request covers only the theme or work it names.
+   - Still report facts truthfully: never state that a result was preregistered or confirmed on separate data when it was not, and word claims no more strongly than the evidence (design, n, interval, robustness) supports.
+   - Rule 3 stays: it is an ordinary commit of definitions before counting, not a freeze; definitions may be changed later as rule 3 describes.
 
 ## 4. Running analyses
 
@@ -87,7 +93,7 @@ Rules:
 
 - **Progress questions** ("現在の状況は？"): answer with what is running and why, what finished since the last report (with key results), what is blocked, and an estimate of the time left. Not only a percentage.
 - **"自由に分析" requests** If the user did not specify the amount, assume that the user wants you to research about 20 rq cycles.
-- **Delegated decisions** ("判断は任せます"): decide, add a `DEC-` entry marked `delegated` (`委任`) with the reason, and report it. Never decide on the user's behalf: freezing a confirmatory plan, starting confirmatory collection, codebook text, push, PR, posting to GitHub or anything public, deleting raw data.
+- **Delegated decisions** ("判断は任せます"): decide, add a `DEC-` entry marked `delegated` (`委任`) with the reason, and report it. Never decide on the user's behalf: starting any preregistration, freeze or exploratory/confirmatory split (§3 rule 8), freezing a confirmatory plan, starting confirmatory collection, codebook text, push, PR, posting to GitHub or anything public, deleting raw data.
 
 ## 7. Git and GitHub
 

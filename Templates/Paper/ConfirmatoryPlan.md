@@ -2,6 +2,8 @@
 
 Japanese version: [ConfirmatoryPlan.ja.md](ConfirmatoryPlan.ja.md)
 
+**Use only when the user explicitly asks for a confirmatory plan, preregistration or freeze** (`CLAUDE.md` §3 rule 8).
+
 Create as `ResearchNotes/Papers/<ThemeId>/ConfirmatoryPlan.md`. A plan for testing hypotheses from exploration once, on data not yet read. Commit it **before** reading the confirmatory data; on the user's instruction, add a freeze tag (e.g. `t01-freeze`). The git commit time is the registration time. Only the user decides to add the freeze tag and to start collecting confirmatory data.
 
 The plan must be auditable alone (see "Self-containment" in [README.md](README.md)): copy what it rests on instead of pointing to other notes; keep source pointers for tracing only.
