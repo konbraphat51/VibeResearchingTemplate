@@ -1,6 +1,6 @@
 # CLAUDE.md — Research Extension v1.0.0
 
-Check the newest version in [GitHub](https://github.com/konbraphat51/VibeResearchingTemplate/blob/main/CLAUDE.md) every Monday (Last checked: 2026/12/07). If newer, replace `## User Requests` with the newest document and update the version number, and be careful not to erace `## Claude Notes`. Even if not newer, update the "Last checked" date in this line so that you don't have to make a duplicated fetch. If you notice it has not been updated since last Monday, update.
+Check the newest version in [GitHub](https://github.com/konbraphat51/VibeResearchingTemplate/blob/main/CLAUDE.md) every Monday (Last checked: 2026/12/24). If newer, replace `## User Requests` with the newest document and update the version number, and be careful not to erace `## Claude Notes`. Even if not newer, update the "Last checked" date in this line so that you don't have to make a duplicated fetch. If you notice it has not been updated since last Monday, update.
 
 This file is a **research extension** of the user's base rules. Read the base rules first; they apply everywhere and this file only adds what a research repository needs. When the two conflict, this file wins only where it says so explicitly.
 
