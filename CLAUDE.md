@@ -83,6 +83,12 @@ Rules:
 - External APIs: build rate limits, retries and resumable checkpoints into collectors from the start; record each discovered limit in Claude Notes. Respect terms of use and note restrictions in `DataSources.md`. Never write user names to outputs; hash IDs with a salt kept in `DATA_ROOT`.
 - If you are trying to use paid terms such as LLM API, you need to earn permission from the user every time before running.
   - Give best effort to lower the financial cost as much as possible. Cache prompting, for example.
+- **Qualitative data through the OpenAI API** (coding, classifying, extracting from or summarizing text): always implement it with Flex processing and prompt caching.
+  - Flex: send `service_tier="flex"` with a long timeout (15 minutes or more). On 429 `flex_unavailable`, wait as the retry headers say and retry with backoff; never fall back to the standard tier without the user's permission.
+  - OpenAI is winding Flex down and newer models do not support it. Check the [Flex guide](https://developers.openai.com/api/docs/guides/flex-processing) and the pricing page before choosing a model; if the model needed has no Flex, tell the user and propose the cheapest alternative (e.g. Batch API).
+  - Prompt caching: put the fixed part (instructions, codebook, examples, output schema) first and byte-identical in every request, and the item to process last. Follow the [caching guide](https://developers.openai.com/api/docs/guides/prompt-caching) for the chosen model's minimum length, cache key, retention and cache-write price.
+  - Save each response under `DATA_ROOT`, keyed by model, prompt and input, so that a rerun or resume never pays twice for the same item.
+  - Run a small pilot first: log input, cached and output tokens, confirm that cached tokens are above zero, and give the user the estimated total cost when asking permission for the full run.
 
 ## 5. Agents, models and tokens
 
