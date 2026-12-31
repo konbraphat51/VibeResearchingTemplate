@@ -40,7 +40,6 @@ def _build_parser() -> argparse.ArgumentParser:
     analyze.add_argument("--data-root", default=None, help="Data root to run on (default: DATA_ROOT or ./Data).")
     analyze.add_argument("--slots", type=int, default=1, help="Analyses allowed to run at once on this machine.")
     analyze.add_argument("--no-lock", action="store_true", help="Skip the slot lock (tests and synthetic data only).")
-    analyze.add_argument("--seed", type=int, default=20260101, help="Seed passed to every analysis.")
     analyze.set_defaults(handler=_analyze)
 
     results = commands.add_parser("results", help="Inspect stored results.").add_subparsers()
@@ -80,7 +79,7 @@ def _analyze(arguments: argparse.Namespace) -> int:
         return 2
     data_root = resolve_data_root(arguments.data_root)
     store = ResultStore(results_dir(data_root))
-    context = AnalysisContext(data_root=data_root, figures_dir=figures_dir(data_root), seed=arguments.seed)
+    context = AnalysisContext(data_root=data_root, figures_dir=figures_dir(data_root))
     for analysis_id, analysis in selected.items():
         print(f"Running {analysis_id}: {analysis.title}", flush=True)
         if arguments.no_lock:

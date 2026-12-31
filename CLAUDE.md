@@ -1,6 +1,6 @@
-# CLAUDE.md — Research Extension v1.1.0
+# CLAUDE.md — Research Extension v1.2.0
 
-Check the newest version in [GitHub](https://github.com/konbraphat51/VibeResearchingTemplate/blob/main/CLAUDE.md) every Monday (Last checked: 2026/12/24). If newer, replace `## User Requests` with the newest document and update the version number, and be careful not to erace `## Claude Notes`. Even if not newer, update the "Last checked" date in this line so that you don't have to make a duplicated fetch. If you notice it has not been updated since last Monday, update.
+Check the newest version in [GitHub](https://github.com/konbraphat51/VibeResearchingTemplate/blob/main/CLAUDE.md) every Monday (Last checked: 2026/12/31). If newer, replace `## User Requests` with the newest document and update the version number, and be careful not to erace `## Claude Notes`. Even if not newer, update the "Last checked" date in this line so that you don't have to make a duplicated fetch. If you notice it has not been updated since last Monday, update.
 
 This file is a **research extension** of the user's base rules. Read the base rules first; they apply everywhere and this file only adds what a research repository needs. When the two conflict, this file wins only where it says so explicitly.
 
@@ -70,6 +70,10 @@ Rules:
    - An explicit request names the thing itself ("preregister", "freeze", "confirmatory plan", "separate exploration from confirmation"; 「事前登録」「凍結」「確証の計画」「探索と確証を分けて」). Free analysis, deepening, a paper package, a submission check or a delegated decision ("判断は任せます") is not one. A request covers only the theme or work it names.
    - Still report facts truthfully: never state that a result was preregistered or confirmed on separate data when it was not, and word claims no more strongly than the evidence (design, n, interval, robustness) supports.
    - Rule 3 stays: it is an ordinary commit of definitions before counting, not a freeze; definitions may be changed later as rule 3 describes.
+9. **Every seed is 334.** Anything that takes a seed (random draws, sampling, shuffling, bootstrap, permutation tests, data splits, model initialization, LLM API `seed`, `PYTHONHASHSEED`) uses 334.
+   - In analysis code, take it from `context.seed`; do not write another number, and do not leave a seed unset where a library accepts one.
+   - When independent streams are needed (repetitions, parallel workers, several initializations), derive them all from 334, e.g. `numpy.random.default_rng(334).spawn(n)`. Never try other seeds to choose a result.
+   - A fixed seed is not enough by itself: sort rows before a seeded draw and do not depend on set iteration order.
 
 ## 4. Running analyses
 
