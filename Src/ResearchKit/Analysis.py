@@ -5,6 +5,9 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, ClassVar
 
+SEED = 334
+"""The only seed used in this repository (CLAUDE.md §3 rule 9)."""
+
 
 @dataclass(frozen=True)
 class AnalysisContext:
@@ -18,7 +21,7 @@ class AnalysisContext:
 
     data_root: Path
     figures_dir: Path
-    seed: int = 20260101
+    seed: int = SEED
 
 
 class Analysis(ABC):
